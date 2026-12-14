@@ -1,0 +1,2395 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Free Keyword Research Tool – Google &amp; YouTube Keyword + Competitor Position Checker</title>
+  <meta name="title" content="Free Keyword Research Tool – Discover What People Search on Google & YouTube" />
+  <meta name="description" content="Free Keyword Research Tool & Google Autocomplete Keyword Generator. Compare your website vs competitor keywords, check keyword positions, Topic Clusters, Search Intent, KD% & CSV export." />
+  <meta name="keywords" content="Free Keyword Research Tool, What People Search on Google, Google Autocomplete Keyword Generator, Website Keyword Comparison, Free Semrush Alternative, Hinglish Keyword Research" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free Keyword Research Tool – Discover What People Search on Google & YouTube" />
+  <meta property="og:description" content="Free alternative to Semrush & KeywordTool.io. Extract Google/YouTube keywords, compare your website vs competitors, and export CSV." />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free Keyword Research Tool – Google & YouTube Autocomplete Suite" />
+  <meta name="twitter:description" content="Find keywords, compare website rankings vs competitors, and build SEO content briefs 100% free." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "KeywordSaathi – Free Keyword Research & Competitor Rank Tool",
+    "applicationCategory": "SEOApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "description": "Free Google & YouTube keyword research tool with Competitor Website Comparison, Position Checker, Topic Clusters, Search Intent, and Content Briefs."
+  }
+  </script>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50: '#eef2ff', 100: '#e0e7ff', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca' }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: #f8fafc; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    .sort-header { cursor: pointer; user-select: none; }
+    .sort-header:hover { color: #4f46e5; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-800">
+
+  <!-- Top Navigation Bar -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 text-white flex items-center justify-center shadow-sm">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-bold text-slate-900 tracking-tight text-lg">Keyword<span class="text-indigo-600">Saathi</span></span>
+          <span class="hidden md:inline-block ml-2 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">All-in-One SEO</span>
+        </div>
+      </a>
+
+      <nav class="flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="#how-to-use" class="hidden sm:inline hover:text-indigo-600 transition">Guide</a>
+        <a href="#faq" class="hidden sm:inline hover:text-indigo-600 transition">FAQ</a>
+
+        <span class="inline-flex items-center gap-1.5 px-2 py-1.5 text-[11px] font-semibold text-slate-500" title="Current connection mode">
+          <span id="modeDot" class="w-2 h-2 rounded-full bg-amber-500"></span>
+          <span id="modeLabel">Demo Mode</span>
+        </span>
+        <button id="openAdminPanelBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8a4 4 0 100 8 4 4 0 000-8z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.7 1.7 0 00.34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 00-1.78.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 00-1.78-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 009.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 00-.34-1.88l-.06-.06 1.7-2.94.08.02a1.7 1.7 0 001.78-.7l.04-.07h3.4l.04.07a1.7 1.7 0 001.78.7l.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0019.6 11l.08.04v3.4z"/></svg>
+          Admin Panel
+          <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- Hero & H1 -->
+    <section class="text-center max-w-4xl mx-auto mb-6">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold mb-3">
+        <span>Free Semrush Alternative</span>
+        <span class="text-indigo-300">•</span>
+        <span>Website vs Competitor Rank Compare</span>
+        <span class="text-indigo-300">•</span>
+        <span>English &amp; Hinglish</span>
+      </div>
+      <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        Free Keyword Research Tool – Discover What People Search on Google &amp; YouTube
+      </h1>
+      <p class="mt-2.5 text-slate-600 text-sm sm:text-base">
+        Find Google &amp; YouTube keywords, compare <strong>Your Website vs Competitor Website positions</strong>, inspect Search Intent, Topic Clusters, and export CSV—100% free.
+      </p>
+    </section>
+
+    <!-- Top Search Bar Card -->
+    <section aria-label="Keyword Search Control" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-5 mb-5">
+      <form id="searchForm" class="space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+          <!-- Platform Toggle -->
+          <div class="inline-flex p-1 bg-slate-100 rounded-xl self-start" role="group" aria-label="Platform Selector">
+            <button type="button" data-platform="google" class="platform-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition bg-white text-indigo-600 shadow-sm">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"/>
+              </svg>
+              Google Search
+            </button>
+            <button type="button" data-platform="youtube" class="platform-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-slate-600 hover:text-slate-900">
+              <svg class="w-4 h-4 text-red-600" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              YouTube Search
+            </button>
+          </div>
+
+          <!-- Market & Depth -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <div class="flex items-center gap-1.5">
+              <label for="regionSelect" class="text-xs font-medium text-slate-500">Market:</label>
+              <select id="regionSelect" class="bg-slate-50 border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium rounded-lg px-2.5 py-2 focus:ring-2 focus:ring-indigo-500">
+                <option value="in-en" selected>🇮🇳 India (English)</option>
+                <option value="in-hi">🇮🇳 India (Hindi/Hinglish)</option>
+                <option value="us-en">🇺🇸 Global (US)</option>
+              </select>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <label for="depthSelect" class="text-xs font-medium text-slate-500">Depth:</label>
+              <select id="depthSelect" class="bg-slate-50 border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium rounded-lg px-2.5 py-2 focus:ring-2 focus:ring-indigo-500">
+                <option value="standard" selected>Standard (A–Z + Questions · 35)</option>
+                <option value="deep">Semrush Deep (A–Z, 0–9, Buyer · 58)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seed Input Row -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <div class="relative flex-1">
+            <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+              </svg>
+            </div>
+            <input
+              id="seedInput"
+              type="text"
+              required
+              autocomplete="off"
+              placeholder='e.g., "sip calculator", "youtube se paise", "best phone under 15000"'
+              class="w-full pl-11 pr-4 py-3 text-slate-900 bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm sm:text-base transition"
+            />
+          </div>
+
+          <button id="findBtn" type="submit" class="inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-70 text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition text-sm sm:text-base whitespace-nowrap">
+            <svg id="btnSpinner" class="hidden animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+            </svg>
+            <span id="btnText">Find Keywords</span>
+          </button>
+
+          <button id="stopBtn" type="button" class="hidden px-4 py-3 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-100 font-medium text-sm">Stop</button>
+        </div>
+
+        <!-- Sample Chips -->
+        <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+          <span>Try:</span>
+          <button type="button" class="sample-chip px-2.5 py-1 rounded-md bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 transition">sip calculator</button>
+          <button type="button" class="sample-chip px-2.5 py-1 rounded-md bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 transition">youtube se paise</button>
+          <button type="button" class="sample-chip px-2.5 py-1 rounded-md bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 transition">best phone under 15000</button>
+          <button type="button" class="sample-chip px-2.5 py-1 rounded-md bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 transition">blogging kaise start kare</button>
+        </div>
+
+        <!-- Live Progress Bar -->
+        <div id="progressContainer" class="hidden pt-1">
+          <div class="flex items-center justify-between text-xs font-medium text-slate-600 mb-1">
+            <span id="progressLabel">Scanning A-Z suggestions: 0/35...</span>
+            <span id="progressPercent">0%</span>
+          </div>
+          <div class="w-full bg-slate-100 rounded-full h-2 overflow-hidden">
+            <div id="progressBar" class="bg-indigo-600 h-2 rounded-full transition-all duration-150" style="width: 0%"></div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- Workspace Navigation Tabs -->
+    <section id="workspaceWrapper" class="mb-12">
+      <div class="flex items-center gap-1.5 overflow-x-auto pb-2 mb-4 border-b border-slate-200" role="tablist">
+        <button type="button" data-view="magic" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold bg-white text-indigo-600 border border-b-0 border-slate-200 shadow-sm">
+          <span>Keyword Magic Tool</span>
+          <span id="badgeMagicCount" class="px-1.5 py-0.5 text-[11px] rounded-full bg-indigo-100 text-indigo-700">0</span>
+        </button>
+
+        <button type="button" data-view="sitecompare" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>Website &amp; Rank Compare</span>
+          <span class="px-1.5 py-0.5 text-[10px] font-bold uppercase rounded bg-emerald-100 text-emerald-700">Beginner</span>
+        </button>
+
+        <button type="button" data-view="overview" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>Keyword Overview</span>
+        </button>
+
+        <button type="button" data-view="gap" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>Topic Gap</span>
+        </button>
+
+        <button type="button" data-view="manager" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>Saved Lists</span>
+          <span id="badgeSavedCount" class="px-1.5 py-0.5 text-[11px] rounded-full bg-slate-200 text-slate-700">0</span>
+        </button>
+
+        <button type="button" data-view="brief" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>SEO Content Brief</span>
+        </button>
+        <button type="button" data-view="growth" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>SEO Growth Plan</span><span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-emerald-100 text-emerald-700">7 Steps</span>
+        </button>
+        <button type="button" data-view="audit" class="workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition">
+          <span>Website SEO Audit</span><span class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-blue-100 text-blue-700">Live Check</span>
+        </button>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- VIEW 1: KEYWORD MAGIC TOOL                                          -->
+      <!-- =================================================================== -->
+      <div id="view-magic" class="workspace-view">
+        <div id="magicEmptyPrompt" class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 text-center shadow-sm">
+          <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto mb-3">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/></svg>
+          </div>
+          <h2 class="text-lg font-bold text-slate-900">Start Discovering Keywords or Compare Your Website</h2>
+          <p class="text-sm text-slate-500 mt-1 max-w-lg mx-auto">
+            Upar koi seed keyword likhein aur <strong>Find Keywords</strong> dabayein, ya beginner-friendly <strong>Website &amp; Rank Compare</strong> tab khol kar apni aur competitor ki website compare karein.
+          </p>
+          <button id="goToCompareShortcut" type="button" class="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs sm:text-sm font-semibold hover:bg-emerald-100 transition">
+            Compare My Website vs Competitor →
+          </button>
+        </div>
+
+        <div id="magicDashboard" class="hidden space-y-4">
+          <div class="flex items-start gap-2.5 px-4 py-2.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-indigo-900">
+            <svg class="w-4 h-4 text-indigo-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <p>
+              <strong>Metrics Guide:</strong> Keywords come directly from Google/YouTube Autocomplete. <em>Est. Vol</em>, <em>KD%</em>, <em>CPC</em>, and <em>Trend</em> are relative algorithmic estimates based on autocomplete rank, word count, and commercial signals.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            <!-- Left Sidebar: Topic Clusters -->
+            <aside class="lg:col-span-3 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              <div class="px-4 py-3 border-b border-slate-200 bg-slate-50/70 flex items-center justify-between">
+                <h2 class="text-xs font-bold uppercase tracking-wider text-slate-700">Topic Clusters</h2>
+                <span id="clusterTotalCount" class="text-xs font-semibold text-indigo-600">0 groups</span>
+              </div>
+              <div id="clusterList" class="p-2 max-h-[520px] overflow-y-auto custom-scrollbar space-y-1 text-sm"></div>
+            </aside>
+
+            <!-- Right Table Panel -->
+            <div class="lg:col-span-9 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              <div class="p-4 border-b border-slate-200 bg-slate-50/60 space-y-3">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" data-tab="all" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white shadow-sm">
+                      All Keywords (<span id="countAll">0</span>)
+                    </button>
+                    <button type="button" data-tab="questions" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+                      Questions (Kaise/Kya/How/What) (<span id="countQuestions">0</span>)
+                    </button>
+                    <button type="button" data-tab="longtail" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+                      Long-Tail (4+ Words) (<span id="countLongtail">0</span>)
+                    </button>
+                  </div>
+
+                  <div class="relative w-full md:w-64">
+                    <input id="filterInput" type="text" placeholder="Search within results..." class="w-full pl-8 pr-3 py-1.5 text-xs sm:text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                    <svg class="w-4 h-4 text-slate-400 absolute left-2.5 top-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/></svg>
+                  </div>
+                </div>
+
+                <!-- Advanced Semrush Filters -->
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 pt-2 border-t border-slate-200/70">
+                  <select id="intentFilter" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-700">
+                    <option value="all">Intent: All</option>
+                    <option value="Informational">Informational (I)</option>
+                    <option value="Commercial">Commercial (C)</option>
+                    <option value="Transactional">Transactional (T)</option>
+                    <option value="Navigational">Navigational (N)</option>
+                  </select>
+                  <select id="kdFilter" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-700">
+                    <option value="all">Est. KD%: All</option>
+                    <option value="very-easy">Very Easy (0–14%)</option>
+                    <option value="easy">Easy (0–29%)</option>
+                    <option value="possible">Possible (30–49%)</option>
+                    <option value="hard">Hard (50%+)</option>
+                  </select>
+                  <select id="wordCountFilter" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-700">
+                    <option value="all">Words: Any</option>
+                    <option value="1-2">1–2 words</option>
+                    <option value="3">3 words</option>
+                    <option value="4+">4+ words</option>
+                  </select>
+                  <input id="includeFilter" type="text" placeholder="Include (e.g. hindi)" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-700" />
+                  <input id="excludeFilter" type="text" placeholder="Exclude (e.g. pdf)" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-700" />
+                </div>
+              </div>
+
+              <!-- Bulk Action Bar -->
+              <div class="px-4 py-2.5 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-white">
+                <div class="flex items-center gap-3">
+                  <label class="inline-flex items-center gap-2 cursor-pointer text-xs sm:text-sm font-medium text-slate-700">
+                    <input id="selectAllCheckbox" type="checkbox" class="w-4 h-4 rounded border-slate-300 text-indigo-600" />
+                    <span>Select All</span>
+                  </label>
+                  <span id="selectedCountBadge" class="text-xs text-slate-500">0 selected</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                  <button id="saveSelectedBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100">+ Save to List</button>
+                  <button id="copySelectedBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-700 hover:bg-slate-50">Copy Selected</button>
+                  <button id="downloadCsvBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">Download CSV</button>
+                  <button id="downloadJsonBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-700 hover:bg-slate-50">JSON</button>
+                </div>
+              </div>
+
+              <!-- Keyword Table -->
+              <div class="overflow-x-auto max-h-[560px] custom-scrollbar">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-slate-50 sticky top-0 z-10 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                    <tr>
+                      <th class="py-3 pl-4 pr-2 w-8"></th>
+                      <th class="py-3 px-2 sort-header" data-sort="keyword">Keyword ↕</th>
+                      <th class="py-3 px-2 w-16 sort-header" data-sort="intent">Intent ↕</th>
+                      <th class="py-3 px-2 w-24 sort-header" data-sort="estVolume">Est. Vol ↕</th>
+                      <th class="py-3 px-2 w-20 hidden md:table-cell">Trend</th>
+                      <th class="py-3 px-2 w-24 sort-header" data-sort="kd">Est. KD% ↕</th>
+                      <th class="py-3 px-2 w-20 hidden sm:table-cell sort-header" data-sort="cpc">Est. CPC ↕</th>
+                      <th class="py-3 px-2 w-16 hidden lg:table-cell sort-header" data-sort="wordCount">Words ↕</th>
+                      <th class="py-3 pl-2 pr-4 text-right w-24">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="keywordTableBody" class="divide-y divide-slate-100 text-xs sm:text-sm"></tbody>
+                </table>
+
+                <div id="emptyFilterState" class="hidden py-12 px-4 text-center text-slate-500">
+                  <p class="font-medium text-slate-700">No keywords match your active filters.</p>
+                  <button id="resetFiltersBtn" type="button" class="mt-2 text-xs font-semibold text-indigo-600 hover:underline">Reset all filters</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- VIEW 2: BEGINNER WEBSITE & COMPETITOR KEYWORD + POSITION COMPARE    -->
+      <!-- =================================================================== -->
+      <div id="view-sitecompare" class="workspace-view hidden space-y-5">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-bold text-slate-900">
+                Website vs Competitor Keyword &amp; Position Comparison (Beginner Mode)
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Apni website aur competitor website ka domain daalein—dekhein kis keyword par kaun kis position par rank kar raha hai aur aapko kahan easy opportunity mil sakti hai.
+              </p>
+            </div>
+            <span id="serpModeBadge" class="self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+              <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+              Simulation + 1-Click Live Check
+            </span>
+          </div>
+
+          <form id="siteCompareForm" class="grid grid-cols-1 md:grid-cols-4 gap-3">
+            <div>
+              <label for="mySiteInput" class="block text-xs font-semibold text-slate-700 mb-1">1. Aapki Website (Your Domain)</label>
+              <input id="mySiteInput" type="text" required placeholder="e.g., myblog.in" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:ring-2 focus:ring-indigo-500" />
+            </div>
+
+            <div>
+              <label for="compSiteInput" class="block text-xs font-semibold text-slate-700 mb-1">2. Competitor Website</label>
+              <input id="compSiteInput" type="text" required placeholder="e.g., groww.in" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:ring-2 focus:ring-indigo-500" />
+            </div>
+
+            <div>
+              <label for="compareSeedInput" class="block text-xs font-semibold text-slate-700 mb-1">3. Niche / Topic Keyword</label>
+              <input id="compareSeedInput" type="text" required placeholder="e.g., sip calculator" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:ring-2 focus:ring-indigo-500" />
+            </div>
+
+            <div class="flex items-end">
+              <button id="runSiteCompareBtn" type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2.5 rounded-xl text-sm shadow-sm transition">
+                Compare &amp; Check Rank
+              </button>
+            </div>
+          </form>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600">
+            <p>
+              <strong>Important:</strong> Competitor ka live rank check karne ke liye Admin Panel mein <strong>Serper.dev API Key</strong> chahiye. Google PageSpeed key sirf Website SEO Audit ke liye hai. Serper key na hone par yahan sirf demo estimate dikhega, live competitor data nahi.
+            </p>
+            <button id="openSerpKeyBtn" type="button" class="shrink-0 px-3 py-2 rounded-lg bg-indigo-600 text-white font-semibold hover:bg-indigo-700">
+              Open Admin Panel
+            </button>
+          </div>
+
+          <div id="compareProgressWrap" class="hidden">
+            <div class="flex justify-between text-xs font-medium text-slate-600 mb-1">
+              <span id="compareProgressLabel">Checking positions...</span>
+              <span id="compareProgressPct">0%</span>
+            </div>
+            <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+              <div id="compareProgressBar" class="bg-emerald-500 h-2 rounded-full transition-all" style="width:0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="siteCompareResults" class="hidden space-y-5">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <button type="button" data-cmpfilter="winning" class="text-left bg-white p-4 rounded-2xl border border-slate-200 shadow-sm hover:border-emerald-300 hover:shadow transition">
+              <p class="text-xs font-semibold text-slate-500">🏆 Aap Aage Hain (Winning)</p>
+              <p id="cmpWinCount" class="text-2xl font-extrabold text-emerald-600 mt-1">0</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Tap to view winning keywords</p>
+            </button>
+
+            <button type="button" data-cmpfilter="behind" class="text-left bg-white p-4 rounded-2xl border border-slate-200 shadow-sm hover:border-amber-300 hover:shadow transition">
+              <p class="text-xs font-semibold text-slate-500">⚠️ Competitor Aage Hai (Behind)</p>
+              <p id="cmpBehindCount" class="text-2xl font-extrabold text-amber-600 mt-1">0</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Tap to view keywords to improve</p>
+            </button>
+
+            <button type="button" data-cmpfilter="missing" class="text-left bg-white p-4 rounded-2xl border border-slate-200 shadow-sm hover:border-indigo-300 hover:shadow transition">
+              <p class="text-xs font-semibold text-slate-500">🎯 Missing Keywords (Opportunity)</p>
+              <p id="cmpMissingCount" class="text-2xl font-extrabold text-indigo-600 mt-1">0</p>
+              <p class="text-[11px] text-slate-400 mt-0.5">Tap to open missing opportunities</p>
+            </button>
+
+            <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+              <p class="text-xs font-semibold text-slate-500">📊 Avg. Position</p>
+              <p id="cmpAvgPos" class="text-lg font-extrabold text-slate-900 mt-1">—</p>
+              <p id="cmpAvgDomains" class="text-[11px] text-slate-400 mt-0.5">You vs Competitor</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-4 border-b border-slate-200 bg-slate-50/70 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-cmpfilter="all" class="cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">All Keywords</button>
+                <button type="button" data-cmpfilter="missing" class="cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700">🎯 Missing Opportunity</button>
+                <button type="button" data-cmpfilter="behind" class="cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700">⚠️ Competitor Ahead</button>
+                <button type="button" data-cmpfilter="winning" class="cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700">🏆 Winning</button>
+                <button type="button" data-cmpfilter="unranked" class="cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700">Unranked</button>
+              </div>
+
+              <div class="flex flex-wrap gap-2">
+                <button id="saveMissingKwsBtn" type="button" class="px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-semibold hover:bg-indigo-100">
+                  + Save Missing to List
+                </button>
+                <button id="exportCompareCsvBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">
+                  Export Comparison CSV
+                </button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto max-h-[540px] custom-scrollbar">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead class="bg-slate-50 sticky top-0 z-10 border-b border-slate-200 text-[11px] font-bold uppercase text-slate-500">
+                  <tr>
+                    <th class="py-3 px-4">Keyword</th>
+                    <th class="py-3 px-3">Est. KD%</th>
+                    <th id="thMySite" class="py-3 px-3 text-indigo-700">Your Pos</th>
+                    <th id="thCompSite" class="py-3 px-3 text-rose-700">Competitor Pos</th>
+                    <th class="py-3 px-3">Status &amp; Beginner Tip</th>
+                    <th class="py-3 px-4 text-right">Verify Live</th>
+                  </tr>
+                </thead>
+                <tbody id="siteCompareBody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+          <div id="compareOpportunityDetails" class="hidden bg-indigo-50 border border-indigo-200 rounded-2xl p-4 sm:p-5 space-y-3" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- VIEW 3: KEYWORD OVERVIEW                                            -->
+      <!-- =================================================================== -->
+      <div id="view-overview" class="workspace-view hidden space-y-5">
+        <div id="overviewEmpty" class="bg-white rounded-2xl border border-slate-200 p-10 text-center text-slate-500">
+          Run a keyword search above to inspect the full <strong>Keyword Overview</strong> dashboard.
+        </div>
+
+        <div id="overviewContent" class="hidden space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Est. Volume Potential</p>
+              <p id="ovVolume" class="text-2xl font-extrabold text-slate-900 mt-1">—</p>
+              <p id="ovVolumeSub" class="text-xs text-slate-500 mt-1">Autocomplete interest signal</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Avg. Est. Difficulty</p>
+              <div class="flex items-baseline gap-2 mt-1">
+                <p id="ovKd" class="text-2xl font-extrabold text-slate-900">—</p>
+                <span id="ovKdLabel" class="text-xs font-semibold px-2 py-0.5 rounded-full">—</span>
+              </div>
+              <div class="w-full bg-slate-100 h-2 rounded-full mt-2.5 overflow-hidden">
+                <div id="ovKdBar" class="h-2 rounded-full bg-emerald-500" style="width: 0%"></div>
+              </div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Primary Search Intent</p>
+              <p id="ovIntent" class="text-xl font-extrabold text-slate-900 mt-1">—</p>
+              <div id="ovIntentBar" class="flex h-2 rounded-full overflow-hidden mt-3 bg-slate-100"></div>
+              <p id="ovIntentLegend" class="text-[11px] text-slate-500 mt-1.5"></p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Total Keywords Found</p>
+              <p id="ovTotal" class="text-2xl font-extrabold text-indigo-600 mt-1">0</p>
+              <p id="ovLongtailShare" class="text-xs text-slate-500 mt-1">0% long-tail (4+ words)</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-bold text-slate-900 text-sm">Top Keyword Variations</h3>
+                <button type="button" data-jump="all" class="jump-magic text-xs font-semibold text-indigo-600 hover:underline">View all →</button>
+              </div>
+              <ul id="ovTopVariations" class="space-y-2 text-xs sm:text-sm"></ul>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-bold text-slate-900 text-sm">Top Questions (PAA Ideas)</h3>
+                <button type="button" data-jump="questions" class="jump-magic text-xs font-semibold text-indigo-600 hover:underline">View all →</button>
+              </div>
+              <ul id="ovTopQuestions" class="space-y-2 text-xs sm:text-sm"></ul>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <h3 class="font-bold text-slate-900 text-sm mb-3">Live SERP &amp; Trends Links</h3>
+              <div id="ovSerpLinks" class="space-y-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- VIEW 4: TOPIC GAP ANALYSIS                                          -->
+      <!-- =================================================================== -->
+      <div id="view-gap" class="workspace-view hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Topic Keyword Gap (Compare Two Seed Topics)</h2>
+          <p class="text-xs sm:text-sm text-slate-500">Compare two related topics side-by-side to see overlapping vs missing keyword opportunities.</p>
+        </div>
+
+        <form id="gapForm" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <input id="gapSeedA" type="text" required placeholder='Topic A (e.g., "sip calculator")' class="px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl" />
+          <input id="gapSeedB" type="text" required placeholder='Topic B (e.g., "mutual fund calculator")' class="px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl" />
+          <button id="runGapBtn" type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-5 py-2.5 rounded-xl text-sm">Compare Topics</button>
+        </form>
+
+        <div id="gapResults" class="hidden space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+            <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-100">
+              <p class="text-xs font-semibold text-emerald-700">Missing in A (Found in B)</p>
+              <p id="gapMissingCount" class="text-2xl font-extrabold text-emerald-800 mt-1">0</p>
+            </div>
+            <div class="p-4 rounded-xl bg-indigo-50 border border-indigo-100">
+              <p class="text-xs font-semibold text-indigo-700">Shared Overlap</p>
+              <p id="gapSharedCount" class="text-2xl font-extrabold text-indigo-800 mt-1">0</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <p class="text-xs font-semibold text-slate-600">Unique to A</p>
+              <p id="gapUniqueACount" class="text-2xl font-extrabold text-slate-800 mt-1">0</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-gaptab="missing" class="gap-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">Missing Opportunities</button>
+            <button type="button" data-gaptab="shared" class="gap-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700">Shared Keywords</button>
+            <button type="button" data-gaptab="uniqueA" class="gap-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700">Unique to Topic A</button>
+          </div>
+
+          <div class="max-h-96 overflow-y-auto custom-scrollbar border border-slate-200 rounded-xl">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead class="bg-slate-50 border-b border-slate-200 text-slate-500 uppercase text-[11px]">
+                <tr>
+                  <th class="py-2.5 px-4">Keyword</th>
+                  <th class="py-2.5 px-3">Source</th>
+                  <th class="py-2.5 px-3">Est. KD%</th>
+                  <th class="py-2.5 px-4 text-right">Copy</th>
+                </tr>
+              </thead>
+              <tbody id="gapTableBody" class="divide-y divide-slate-100"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- VIEW 5: SAVED LISTS (KEYWORD MANAGER)                               -->
+      <!-- =================================================================== -->
+      <div id="view-manager" class="workspace-view hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">Keyword Manager (Saved Lists)</h2>
+            <p class="text-xs sm:text-sm text-slate-500">Save your favorite keywords into lists. Stored locally in your browser.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <input id="newListNameInput" type="text" placeholder="New list name..." class="px-3 py-1.5 text-xs sm:text-sm border border-slate-200 rounded-lg bg-slate-50" />
+            <button id="createListBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white text-xs sm:text-sm font-semibold hover:bg-indigo-700">Create List</button>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
+          <div class="flex items-center gap-2">
+            <label for="savedListSelect" class="text-xs font-semibold text-slate-600">Active List:</label>
+            <select id="savedListSelect" class="border border-slate-200 rounded-lg px-3 py-1.5 text-sm font-medium bg-white"></select>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="exportSavedCsvBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700">Export List CSV</button>
+            <button id="clearSavedListBtn" type="button" class="px-3 py-1.5 rounded-lg border border-red-200 text-red-600 text-xs font-medium hover:bg-red-50">Clear List</button>
+          </div>
+        </div>
+
+        <div id="savedListEmpty" class="py-10 text-center text-sm text-slate-500">
+          List khali hai. <strong>Keyword Magic Tool</strong> mein keywords select karke <strong>"+ Save to List"</strong> par click karein.
+        </div>
+
+        <div id="savedListTableWrap" class="hidden overflow-x-auto border border-slate-200 rounded-xl">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-slate-50 border-b border-slate-200 text-[11px] uppercase text-slate-500">
+              <tr>
+                <th class="py-2.5 px-4">Keyword</th>
+                <th class="py-2.5 px-3">Intent</th>
+                <th class="py-2.5 px-3">Est. KD%</th>
+                <th class="py-2.5 px-3">Words</th>
+                <th class="py-2.5 px-4 text-right">Remove</th>
+              </tr>
+            </thead>
+            <tbody id="savedListBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- VIEW 6: SEO CONTENT BRIEF GENERATOR                                 -->
+      <!-- =================================================================== -->
+      <div id="view-brief" class="workspace-view hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900">SEO Content Brief &amp; Outline Generator</h2>
+            <p class="text-xs sm:text-sm text-slate-500">Turn keywords &amp; Hinglish questions into a ready-to-write blog post or YouTube video outline.</p>
+          </div>
+          <button id="copyBriefBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold">Copy Markdown Brief</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <input id="briefTargetKw" type="text" placeholder="Primary Target Keyword..." class="sm:col-span-2 px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl" />
+          <button id="generateBriefBtn" type="button" class="px-4 py-2.5 rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-700 font-semibold text-sm hover:bg-indigo-100">Generate Brief</button>
+        </div>
+
+        <div id="briefOutput" class="grid grid-cols-1 lg:grid-cols-2 gap-5 pt-2"></div>
+      </div>
+
+      <!-- WEBSITE SEO AUDIT WORKSPACE -->
+      <div id="view-audit" class="workspace-view hidden space-y-5">
+        <div class="bg-gradient-to-r from-slate-900 to-indigo-800 text-white rounded-2xl p-5 sm:p-7">
+          <div class="text-xs uppercase tracking-widest font-bold text-indigo-200">Website health check</div>
+          <h2 class="text-2xl font-extrabold mt-1">Website SEO Audit</h2>
+          <p class="text-sm text-indigo-100 mt-2 max-w-3xl">Apni website ka URL daalein. Google PageSpeed Insights se mobile performance, SEO, accessibility aur best-practice checks run honge. Phir issues aur practical next steps yahin dikhenge.</p>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 space-y-3">
+          <label for="auditUrl" class="block text-sm font-semibold text-slate-800">Website / page URL</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="auditUrl" type="url" inputmode="url" placeholder="https://www.example.com/page" class="min-w-0 flex-1 border border-slate-300 rounded-xl px-3.5 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <button id="runAuditBtn" type="button" class="bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-semibold rounded-xl px-5 py-3 text-sm">Analyze Website</button>
+          </div>
+          <p class="text-xs text-slate-500">Audit Google PageSpeed Insights API par depend karta hai. Public endpoint ki rate limit ho sakti hai; report ek URL aur mobile strategy ke liye run hogi. Yeh full backlink/rank tracker ya Google indexing guarantee nahi hai.</p>
+          <div id="auditStatus" class="hidden rounded-lg p-3 text-sm" role="status" aria-live="polite"></div>
+        </div>
+        <div id="auditResults" class="hidden space-y-4">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3" id="auditScoreCards"></div>
+          <div class="grid lg:grid-cols-2 gap-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3"><div class="flex items-center justify-between"><h3 class="font-bold">Issues to fix</h3><span id="auditIssueCount" class="text-xs font-bold bg-amber-100 text-amber-800 rounded-full px-2 py-1"></span></div><div id="auditIssues" class="space-y-3"></div></div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3"><h3 class="font-bold">Technical &amp; page checks</h3><div id="auditDetails" class="space-y-2 text-sm"></div><div class="pt-3 border-t border-slate-100 flex flex-wrap gap-2"><button id="exportAuditBtn" type="button" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-semibold">Export Audit Report</button><a id="auditPsiLink" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg border text-sm font-semibold text-indigo-700" href="#">Open PageSpeed report</a></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIDEO-BASED SEO IMPLEMENTATION WORKSPACE -->
+      <div id="view-growth" class="workspace-view hidden space-y-5">
+        <div class="bg-gradient-to-r from-indigo-700 to-violet-700 text-white rounded-2xl p-5 sm:p-7">
+          <div class="text-xs uppercase tracking-widest font-bold text-indigo-100">Practical SEO workflow</div>
+          <h2 class="text-2xl font-extrabold mt-1">7-Step SEO Growth Plan</h2>
+          <p class="text-sm text-indigo-100 mt-2 max-w-3xl">Video ke framework ko actionable checklist mein badla gaya hai. Har step complete karein, apne notes save karein aur progress track karein.</p>
+          <div class="mt-5 flex items-center gap-3">
+            <div class="flex-1 bg-white/20 rounded-full h-2.5 overflow-hidden"><div id="growthProgressBar" class="h-full bg-emerald-300 rounded-full" style="width:0%"></div></div>
+            <strong id="growthProgressText" class="text-sm whitespace-nowrap">0% complete</strong>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="lg:col-span-2 space-y-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <div class="flex justify-between gap-3"><h3 class="font-bold text-slate-900">1. Target Keyword & Competition</h3><span class="text-xs text-indigo-600 font-semibold">Research first</span></div>
+              <p class="text-sm text-slate-500">Ek page ke liye ek primary keyword choose karein. Pehle low-competition, relevant opportunities dekhein; sirf estimated KD ko guaranteed ranking na samjhein.</p>
+              <div class="grid sm:grid-cols-2 gap-2"><input id="growthDomain" class="border rounded-lg p-2.5 text-sm" placeholder="Your domain (example.com)"><input id="growthKeyword" class="border rounded-lg p-2.5 text-sm" placeholder="Primary target keyword"></div>
+              <div class="grid sm:grid-cols-2 gap-2"><input id="growthCompetitor" class="border rounded-lg p-2.5 text-sm" placeholder="Competitor domain"><select id="growthDifficulty" class="border rounded-lg p-2.5 text-sm"><option value="">Competition level</option><option>Low</option><option>Medium</option><option>High</option></select></div>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="keyword1"> Keyword relevant hai aur search suggestions se validate kiya.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="keyword2"> Competitor ke ranking pages aur content type check kiye.</label>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-bold text-slate-900">2. Search Intent Match</h3><p class="text-sm text-slate-500">Google results dekh kar samjhein user information, comparison, purchase ya kisi specific page ki talash mein hai. Page ka format us intent se match hona chahiye.</p>
+              <select id="growthIntent" class="w-full border rounded-lg p-2.5 text-sm"><option value="">Choose search intent</option><option>Informational</option><option>Commercial investigation</option><option>Transactional</option><option>Navigational</option></select>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="intent1"> Top search results ka format aur intent inspect kiya.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="intent2"> Content user ke main sawal ka seedha jawab deta hai.</label>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-bold text-slate-900">3. On-Page & Semantic Content</h3><p class="text-sm text-slate-500">Natural related terms, entities aur subtopics cover karein. Keyword stuffing nahi; title, H1, headings, intro, image alt aur internal links ko useful banayein.</p>
+              <textarea id="growthSemantic" rows="3" class="w-full border rounded-lg p-2.5 text-sm" placeholder="Related keywords / entities / subtopics (comma separated)"></textarea>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="content1"> Unique title, meta description aur ek clear H1 likha.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="content2"> Helpful H2/H3, examples, FAQs aur relevant internal links add kiye.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="content3"> Content original, accurate, readable aur genuinely helpful hai.</label>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-bold text-slate-900">4. Publish & Indexing</h3><p class="text-sm text-slate-500">Page publish karne ke baad URL inspect karein, sitemap aur internal links verify karein. Indexing request indexing ki guarantee nahi hoti.</p>
+              <input id="growthPageUrl" class="w-full border rounded-lg p-2.5 text-sm" placeholder="Published page URL">
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="publish1"> Page live, mobile par readable aur working hai.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="publish2"> Sitemap, canonical aur robots/noindex settings verify ki.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="publish3"> Google Search Console URL Inspection check ki.</label>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-bold text-slate-900">5. Quality Backlinks</h3><p class="text-sm text-slate-500">Relevant, trusted websites se naturally earned links par focus karein. Paid/spam links, link farms aur irrelevant directories se bachein.</p>
+              <textarea id="growthBacklinks" rows="2" class="w-full border rounded-lg p-2.5 text-sm" placeholder="Relevant outreach / mention opportunities and notes"></textarea>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="links1"> Linking site relevant aur genuine audience wali hai.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="links2"> Link naturally editorial context mein earn hua; spam tactics use nahi ki.</label>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-bold text-slate-900">6. Technical SEO & Mobile Experience</h3><p class="text-sm text-slate-500">Mobile-first layout, HTTPS, crawlability, clean URLs, Core Web Vitals, broken links aur page experience check karein.</p>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="tech1"> Mobile layout, navigation aur readability test ki.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="tech2"> HTTPS, status codes, canonical, robots.txt aur sitemap check kiye.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="tech3"> Images optimize ki aur Core Web Vitals / page speed inspect ki.</label>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-bold text-slate-900">7. Measure, Improve & Repeat</h3><p class="text-sm text-slate-500">Search Console ke clicks, impressions, CTR aur query/page data dekhein. Performance ke basis par title, content aur internal links improve karein.</p>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="measure1"> Search Console mein target page aur queries monitor ki.</label>
+              <label class="flex gap-2 text-sm"><input type="checkbox" data-growth-check="measure2"> Data ke basis par content refresh / next action plan banaya.</label>
+              <textarea id="growthNotes" rows="3" class="w-full border rounded-lg p-2.5 text-sm" placeholder="Next actions, observations and review date"></textarea>
+            </div>
+          </div>
+          <aside class="space-y-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-3 sticky top-20">
+              <h3 class="font-bold text-slate-900">Your SEO Progress</h3>
+              <div class="text-3xl font-extrabold text-indigo-600" id="growthDoneCount">0/18</div>
+              <p class="text-xs text-slate-500">Checklist tasks completed</p>
+              <button id="saveGrowthPlanBtn" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg py-2.5 text-sm font-semibold">Save My Plan</button>
+              <button id="exportGrowthPlanBtn" class="w-full border border-slate-200 hover:bg-slate-50 rounded-lg py-2.5 text-sm font-semibold">Export SEO Plan</button>
+              <button id="resetGrowthPlanBtn" class="w-full text-red-600 hover:bg-red-50 rounded-lg py-2 text-sm">Reset checklist</button>
+              <p id="growthSaveStatus" class="text-xs text-emerald-700" aria-live="polite">Progress auto-saves in this browser.</p>
+              <div class="text-xs text-slate-500 bg-amber-50 border border-amber-100 rounded-lg p-3">Important: Is checklist mein app ke estimated KD/volume numbers sirf estimates hain. Real ranking, traffic ya backlinks ka live data tabhi milega jab verified data source connect ho.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SEO SECTION: HOW TO USE & FAQ (ENGLISH + HINGLISH)                    -->
+    <!-- ===================================================================== -->
+    <section id="how-to-use" class="space-y-8 mt-10">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-2">
+          How to Use This Free Keyword Research Tool (Beginners Guide – English + Hinglish)
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mb-6">
+          Beginners, bloggers, aur YouTubers ke liye yeh ek complete free SEO toolkit hai jisse aap keyword ideas, competitor gaps, aur article outlines minutes mein bana sakte hain.
+        </p>
+
+        <div class="grid sm:grid-cols-4 gap-4">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center mb-3 text-sm">1</div>
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm">Find Keywords</h3>
+            <p class="text-xs sm:text-sm text-slate-600">Seed keyword daalein (e.g., <em>"sip calculator"</em>) aur Google ya YouTube choose karein. Tool A–Z aur sawaal wale keywords nikaal dega.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center mb-3 text-sm">2</div>
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm">Compare Websites &amp; Rank</h3>
+            <p class="text-xs sm:text-sm text-slate-600"><strong>Website &amp; Rank Compare</strong> tab mein apni website aur competitor website daal kar dekhein kaun kis keyword par aage hai.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center mb-3 text-sm">3</div>
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm">Pick Low Competition</h3>
+            <p class="text-xs sm:text-sm text-slate-600"><strong>Long-Tail (4+ Words)</strong> aur <strong>Very Easy KD%</strong> filters lagayein taaki naye blogs jaldi rank kar sakein.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center mb-3 text-sm">4</div>
+            <h3 class="font-semibold text-slate-900 mb-1 text-sm">Export CSV &amp; Write</h3>
+            <p class="text-xs sm:text-sm text-slate-600">Keywords ko CSV mein export karein ya <strong>SEO Content Brief</strong> tab se H2 headings generate karein.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="faq" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-6">
+          Frequently Asked Questions (FAQ) – English &amp; Hinglish
+        </h2>
+
+        <div class="space-y-5 divide-y divide-slate-100">
+          <div class="pt-1">
+            <h3 class="font-semibold text-slate-900 text-base sm:text-lg">1. Google par log kya search kar rahe hain kaise dekhein?</h3>
+            <p class="mt-1.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Hamara <strong>Google Autocomplete Keyword Generator</strong> aapke ek topic ke aage A–Z letters aur common English/Hinglish words (<em>kaise, kya, how to, best, free</em>) jodkar real Google search suggestions nikaalta hai.
+            </p>
+          </div>
+
+          <div class="pt-5">
+            <h3 class="font-semibold text-slate-900 text-base sm:text-lg">2. Low competition keywords kaise nikale?</h3>
+            <p class="mt-1.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              <strong>Keyword Magic Tool</strong> mein <em>"Long-Tail (4+ Words)"</em> tab aur <em>"Questions"</em> filter use karein. 4 ya usse zyada words wale keywords aur Hinglish queries par naye websites easily rank kar sakti hain.
+            </p>
+          </div>
+
+          <div class="pt-5">
+            <h3 class="font-semibold text-slate-900 text-base sm:text-lg">3. Apni aur Competitor Website ke keywords &amp; position kaise check karein?</h3>
+            <p class="mt-1.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Upar <strong>"Website &amp; Rank Compare"</strong> tab kholein, apni site (e.g., <em>myblog.in</em>), competitor site, aur topic daalein. Demo Mode mein sample results dikhte hain. Live setup ke liye <strong>Admin Panel</strong> mein Worker URL aur Serper.dev API configuration karein.
+            </p>
+          </div>
+
+          <div class="pt-5">
+            <h3 class="font-semibold text-slate-900 text-base sm:text-lg">4. Kya yeh Semrush aur KeywordTool.io ka free alternative hai?</h3>
+            <p class="mt-1.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Bilkul! Paid tools mein free users ke liye keywords hide hote hain. Yeh <strong>100% free alternative to Semrush/KeywordTool.io</strong> hai jisme Topic Clusters, Intent, Website Rank Compare, Saved Lists aur CSV Export sab kuch free hai.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-500">
+      <p>KeywordSaathi • Free Keyword Research &amp; Competitor Compare Tool</p>
+      <p>Single-File App • Works in Demo Mode or Live with Cloudflare Worker</p>
+    </div>
+  </footer>
+
+  <!-- Admin Panel (all integration code and API configuration live here) -->
+  <div id="settingsModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full p-6 shadow-xl border border-slate-200 space-y-4 max-h-[90vh] overflow-y-auto custom-scrollbar">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900">KeywordSaathi Admin Panel</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Demo se alag, saari API keys, Worker code aur live connection settings sirf yahin manage hongi.</p>
+        </div>
+        <button id="closeAdminPanelBtn" type="button" class="text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
+      </div>
+
+      <!-- Temporary Admin Login Gate -->
+      <div id="adminLoginBox" class="rounded-xl border border-indigo-200 bg-indigo-50 p-5 space-y-3">
+        <div>
+          <h4 class="font-bold text-slate-900">Admin Login</h4>
+          <p class="text-xs text-slate-600 mt-1">Admin settings dekhne ke liye authorized email se login karein.</p>
+        </div>
+        <form id="adminLoginForm" class="space-y-3">
+          <div>
+            <label for="adminEmailInput" class="block text-xs font-semibold text-slate-700 mb-1">Admin Email</label>
+            <input id="adminEmailInput" type="email" autocomplete="username" required placeholder="Admin email" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white" />
+          </div>
+          <div>
+            <label for="adminPasswordInput" class="block text-xs font-semibold text-slate-700 mb-1">Password</label>
+            <input id="adminPasswordInput" type="password" autocomplete="current-password" required placeholder="Password" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white" />
+          </div>
+          <p id="adminLoginError" class="hidden text-xs font-semibold text-red-600" role="alert">Email ya password galat hai.</p>
+          <button type="submit" class="w-full px-4 py-2.5 rounded-lg bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700">Login to Admin Panel</button>
+        </form>
+      </div>
+      <div id="adminProtectedContent" class="hidden space-y-4">
+        <div class="flex items-center justify-between rounded-lg bg-emerald-50 border border-emerald-200 px-3 py-2">
+          <span class="text-xs font-semibold text-emerald-700">Admin access granted</span>
+          <button id="adminLogoutBtn" type="button" class="text-xs font-bold text-red-600 hover:underline">Logout</button>
+        </div>
+
+      <!-- Autocomplete Worker Section -->
+      <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <label for="workerUrlInput" class="text-xs font-bold uppercase tracking-wider text-slate-700">1. Google / YouTube Worker Connection</label>
+          <div class="flex items-center gap-3">
+            <button id="copyWorkerCodeBtn" type="button" class="text-xs font-semibold text-indigo-600 hover:underline">Copy worker.js</button>
+            <button id="downloadWorkerFileBtn" type="button" class="text-xs font-semibold text-emerald-600 hover:underline">Download worker.js</button>
+          </div>
+        </div>
+        <input id="workerUrlInput" type="url" placeholder="https://kw-proxy.your-name.workers.dev (leave blank for Demo)" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white" />
+        <div class="flex items-center justify-between gap-2">
+          <button id="testWorkerBtn" type="button" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-semibold text-slate-700 hover:bg-slate-100">Test Worker</button>
+          <span id="workerTestStatus" class="text-xs text-slate-500 truncate"></span>
+        </div>
+      </div>
+
+      <!-- Google PageSpeed Insights API Section -->
+      <div class="p-4 rounded-xl bg-blue-50 border border-blue-200 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <label for="pageSpeedKeyInput" class="text-xs font-bold uppercase tracking-wider text-slate-700">Google PageSpeed Insights API Key</label>
+          <a href="https://console.cloud.google.com/apis/library/pagespeedonline.googleapis.com" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-blue-700 hover:underline">Get API Key ↗</a>
+        </div>
+        <input id="pageSpeedKeyInput" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your Google PageSpeed API Key" class="w-full px-3 py-2 text-sm border border-blue-200 rounded-lg bg-white" />
+        <p class="text-[11px] text-slate-600">Yeh key Website SEO Audit ke liye zaroori hai. Save Settings dabane ke baad isi browser mein rahegi. Browser mein rakhi API key fully secure nahi hoti; public production website ke liye Cloudflare Worker/server-side secret use karein. Key ko Google Cloud mein website/referrer aur API restrictions se restrict karein.</p>
+      </div>
+
+      <!-- Serper.dev Live Google Rank API Section -->
+      <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <label for="serperKeyInput" class="text-xs font-bold uppercase tracking-wider text-slate-700">2. Website Rank API Key (Serper.dev)</label>
+          <a href="https://serper.dev" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-indigo-600 hover:underline">Get 2,500 Free Checks ↗</a>
+        </div>
+        <input id="serperKeyInput" type="password" placeholder="Paste Serper.dev X-API-KEY (leave blank for Simulation Mode)" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white" />
+        <p class="text-[11px] text-slate-500">
+          Yeh key abhi isi browser ke localStorage mein save hogi. Public website par production use ke liye API key ko Cloudflare Worker ke server-side secret mein shift karna zaroori hai; browser mein key rakhna fully secure nahi hai.
+        </p>
+      </div>
+
+      <div class="rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs leading-relaxed text-amber-800">
+        <strong>Important:</strong> Demo page par koi code paste na karein. Saari configuration isi Admin Panel mein rakhi gayi hai. Worker code ko Copy / Download karke Cloudflare Workers mein deploy karna hota hai; sirf code copy ya paste karne se Worker deploy nahi hota. Serper API key filhaal isi browser mein save hogi, isliye public production ke liye ise baad mein server-side secret par shift karna hoga.
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button id="saveSettingsBtn" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700">Save Settings</button>
+      </div>
+      </div><!-- /adminProtectedContent -->
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+    <span id="toastMessage">Done!</span>
+  </div>
+
+  <!-- Core Application JavaScript -->
+  <script>
+    const DEFAULT_WORKER_URL = "";
+    const REQUEST_DELAY_MS = 120;
+    const STORAGE_KEYS = {
+      workerUrl: "kwsaathi_worker_url",
+      serperKey: "kwsaathi_serper_key",
+      pageSpeedKey: "kwsaathi_pagespeed_api_key",
+      savedLists: "kwsaathi_saved_lists"
+    };
+
+    // Complete Production Cloudflare Worker Script (copyable & downloadable from Settings)
+    const WORKER_JS_SOURCE = `const CACHE_TTL_SECONDS = 86400;
+const UPSTREAM_TIMEOUT_MS = 8000;
+
+const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Accept",
+  "Access-Control-Max-Age": "86400",
+};
+
+function jsonResponse(payload, status = 200, extraHeaders = {}) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      ...CORS_HEADERS,
+      ...extraHeaders,
+    },
+  });
+}
+
+export default {
+  async fetch(request, env, ctx) {
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: CORS_HEADERS });
+    }
+    if (request.method !== "GET") {
+      return jsonResponse({ error: "Method not allowed. Use GET or OPTIONS." }, 405);
+    }
+
+    try {
+      const url = new URL(request.url);
+      const rawQuery = url.searchParams.get("q");
+      const rawSource = (url.searchParams.get("source") || "google").toLowerCase().trim();
+      const rawGl = (url.searchParams.get("gl") || "in").toLowerCase().trim();
+      const rawHl = (url.searchParams.get("hl") || "en").toLowerCase().trim();
+
+      if (!rawQuery || rawQuery.trim().length === 0) {
+        return jsonResponse({ error: "Missing required query parameter: 'q'." }, 400);
+      }
+
+      const q = rawQuery.trim();
+      if (q.length > 200) {
+        return jsonResponse({ error: "Query parameter 'q' exceeds 200 characters." }, 400);
+      }
+
+      if (rawSource !== "google" && rawSource !== "youtube") {
+        return jsonResponse({ error: "Invalid 'source'. Must be 'google' or 'youtube'." }, 400);
+      }
+
+      const gl = /^[a-z]{2}$/.test(rawGl) ? rawGl : "in";
+      const hl = /^[a-z]{2}(-[a-z]{2})?$/.test(rawHl) ? rawHl : "en";
+      const source = rawSource;
+
+      const cacheUrl = new URL(url.origin + url.pathname);
+      cacheUrl.searchParams.set("q", q.toLowerCase());
+      cacheUrl.searchParams.set("source", source);
+      cacheUrl.searchParams.set("gl", gl);
+      cacheUrl.searchParams.set("hl", hl);
+
+      const cacheKey = new Request(cacheUrl.toString(), { method: "GET" });
+      const cache = caches.default;
+
+      const cachedResponse = await cache.match(cacheKey);
+      if (cachedResponse) {
+        const hitHeaders = new Headers(cachedResponse.headers);
+        hitHeaders.set("X-Cache", "HIT");
+        Object.entries(CORS_HEADERS).forEach(([k, v]) => hitHeaders.set(k, v));
+        return new Response(cachedResponse.body, {
+          status: cachedResponse.status,
+          headers: hitHeaders,
+        });
+      }
+
+      const upstreamUrl =
+        source === "youtube"
+          ? \`https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=\${encodeURIComponent(hl)}&gl=\${encodeURIComponent(gl)}&q=\${encodeURIComponent(q)}\`
+          : \`https://suggestqueries.google.com/complete/search?client=firefox&hl=\${encodeURIComponent(hl)}&gl=\${encodeURIComponent(gl)}&q=\${encodeURIComponent(q)}\`;
+
+      const upstreamResponse = await fetch(upstreamUrl, {
+        method: "GET",
+        headers: {
+          "User-Agent": "Mozilla/5.0 (compatible; KeywordSaathiBot/1.0)",
+          "Accept": "application/json",
+        },
+        signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
+      });
+
+      if (!upstreamResponse.ok) {
+        return jsonResponse(
+          { error: "Upstream autocomplete service returned an error.", upstreamStatus: upstreamResponse.status },
+          502
+        );
+      }
+
+      const rawData = await upstreamResponse.json();
+      const suggestions =
+        Array.isArray(rawData) && Array.isArray(rawData[1])
+          ? rawData[1].filter((item) => typeof item === "string")
+          : [];
+
+      const response = jsonResponse({ query: q, source, suggestions }, 200, {
+        "Cache-Control": \`public, max-age=\${CACHE_TTL_SECONDS}\`,
+        "X-Cache": "MISS",
+      });
+
+      ctx.waitUntil(cache.put(cacheKey, response.clone()));
+      return response;
+    } catch (err) {
+      const isTimeout = err && err.name === "TimeoutError";
+      return jsonResponse(
+        { error: isTimeout ? "Upstream request timed out." : "Internal server error.", details: err?.message || "Unknown" },
+        isTimeout ? 504 : 500
+      );
+    }
+  },
+};`;
+
+    const state = {
+      workerUrl: localStorage.getItem(STORAGE_KEYS.workerUrl) || DEFAULT_WORKER_URL,
+      serperKey: localStorage.getItem(STORAGE_KEYS.serperKey) || "",
+      pageSpeedKey: localStorage.getItem(STORAGE_KEYS.pageSpeedKey) || "",
+      platform: "google",
+      isScanning: false,
+      abortController: null,
+      seed: "",
+      rawKeywords: [],
+      activeView: "magic",
+      activeTab: "all",
+      activeCluster: "all",
+      filterQuery: "",
+      intentFilter: "all",
+      kdFilter: "all",
+      wordCountFilter: "all",
+      includeTerms: "",
+      excludeTerms: "",
+      sortBy: "rank",
+      sortDir: "asc",
+      selectedIds: new Set(),
+      savedLists: loadSavedLists(),
+      activeListName: "My SEO List",
+      gapData: { missing: [], shared: [], uniqueA: [] },
+      activeGapTab: "missing",
+      siteCompareRows: [],
+      siteCompareFilter: "all",
+      lastCompareDomains: { mine: "", comp: "" }
+    };
+
+    function loadSavedLists() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(STORAGE_KEYS.savedLists) || "{}");
+        if (parsed && typeof parsed === "object" && Object.keys(parsed).length > 0) return parsed;
+      } catch {}
+      return { "My SEO List": [] };
+    }
+
+    function persistSavedLists() {
+      localStorage.setItem(STORAGE_KEYS.savedLists, JSON.stringify(state.savedLists));
+      updateSavedBadge();
+    }
+
+    const $ = (id) => document.getElementById(id);
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+    let toastTimer;
+    function showToast(msg) {
+      $("toastMessage").textContent = msg;
+      $("toast").classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => $("toast").classList.add("hidden"), 2500);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+
+    function updateModeBadges() {
+      const liveWorker = Boolean(state.workerUrl.trim());
+      $("modeDot").className = liveWorker ? "w-2 h-2 rounded-full bg-emerald-500" : "w-2 h-2 rounded-full bg-amber-500";
+      $("modeLabel").textContent = liveWorker ? "Live Worker" : "Demo Mode";
+
+      const liveSerp = Boolean(state.serperKey.trim());
+      $("serpModeBadge").className = liveSerp
+        ? "self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200"
+        : "self-start inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200";
+      $("serpModeBadge").innerHTML = liveSerp
+        ? `<span class="w-2 h-2 rounded-full bg-emerald-500"></span>Live Google SERP API Active`
+        : `<span class="w-2 h-2 rounded-full bg-amber-500"></span>Simulation + 1-Click Live Check`;
+    }
+
+    function updateSavedBadge() {
+      const total = Object.values(state.savedLists).reduce((s, a) => s + a.length, 0);
+      $("badgeSavedCount").textContent = total;
+    }
+
+    // =========================================================================
+    // SEMRUSH HEURISTICS
+    // =========================================================================
+    const QUESTION_RE = /\b(how|what|why|when|where|who|which|can|should|kaise|kya|kyu|kyon|kab|kahan|kaun|kitna|kitne|konsa|kaunsa)\b|\?/i;
+    const TRANSACTIONAL_RE = /\b(buy|price|cost|cheap|discount|deal|order|purchase|hire|booking|download|calculator|tool|course|fees|charges|sasta|kharide)\b/i;
+    const COMMERCIAL_RE = /\b(best|top|review|vs|versus|compare|comparison|alternative|under|budget|specs|features|pros|cons|worth|fayde)\b/i;
+    const NAVIGATIONAL_RE = /\b(login|signin|official|website|app|portal|helpline|contact|youtube|amazon|flipkart|zerodha|groww)\b/i;
+
+    function detectIntent(kw) {
+      if (TRANSACTIONAL_RE.test(kw)) return "Transactional";
+      if (COMMERCIAL_RE.test(kw)) return "Commercial";
+      if (NAVIGATIONAL_RE.test(kw)) return "Navigational";
+      return "Informational";
+    }
+
+    function hashString(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h += (h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24);
+      }
+      return Math.abs(h);
+    }
+
+    function estimateMetrics(keyword, score, wordCount, intent, isQuestion) {
+      const h = hashString(keyword.toLowerCase());
+      const baseVol = Math.max(90, Math.round((score * 320 + (h % 650)) / Math.max(1, wordCount * 0.45)));
+      const estVolume = Math.round(baseVol / 10) * 10;
+
+      let kd = 68 - wordCount * 9;
+      if (intent === "Transactional") kd += 14;
+      else if (intent === "Commercial") kd += 10;
+      else if (intent === "Navigational") kd += 18;
+      if (isQuestion) kd -= 10;
+      if (/\b(kaise|kya|hindi|hinglish|mein|se|india|2026)\b/i.test(keyword)) kd -= 8;
+      kd = Math.max(6, Math.min(92, kd + (h % 9) - 4));
+
+      let cpc = 4 + (h % 12);
+      if (intent === "Transactional") cpc += 28;
+      else if (intent === "Commercial") cpc += 18;
+      if (/\b(loan|insurance|sip|mutual|credit|hosting|software|course|marketing)\b/i.test(keyword)) cpc += 35;
+
+      const trend = Array.from({ length: 12 }, (_, i) => {
+        const wave = Math.sin((h % 10) + i * 0.7) * 20;
+        const slope = /\b(2026|new|ai|latest|shorts)\b/i.test(keyword) ? i * 3 : 0;
+        return Math.max(15, Math.min(100, Math.round(50 + wave + slope)));
+      });
+      return { estVolume, kd, cpc, trend };
+    }
+
+    function formatVolume(n) {
+      if (n >= 100000) return `${(n / 100000).toFixed(1)}L`;
+      if (n >= 1000) return `${(n / 1000).toFixed(1)}K`;
+      return String(n);
+    }
+
+    function getKdBadgeStyle(kd) {
+      if (kd <= 14) return { label: "Very Easy", dot: "bg-emerald-500", text: "text-emerald-700", bg: "bg-emerald-50" };
+      if (kd <= 29) return { label: "Easy", dot: "bg-green-500", text: "text-green-700", bg: "bg-green-50" };
+      if (kd <= 49) return { label: "Possible", dot: "bg-amber-400", text: "text-amber-700", bg: "bg-amber-50" };
+      if (kd <= 69) return { label: "Difficult", dot: "bg-orange-500", text: "text-orange-700", bg: "bg-orange-50" };
+      return { label: "Hard", dot: "bg-red-500", text: "text-red-700", bg: "bg-red-50" };
+    }
+
+    function getIntentBadge(intent) {
+      const m = {
+        Informational: { code: "I", cls: "bg-blue-50 text-blue-700 border-blue-200" },
+        Commercial: { code: "C", cls: "bg-amber-50 text-amber-700 border-amber-200" },
+        Transactional: { code: "T", cls: "bg-emerald-50 text-emerald-700 border-emerald-200" },
+        Navigational: { code: "N", cls: "bg-purple-50 text-purple-700 border-purple-200" }
+      };
+      return m[intent] || m.Informational;
+    }
+
+    function buildSparklineSvg(values) {
+      const bars = values.map((v, i) => {
+        const bh = Math.max(2, Math.round((v / 100) * 18));
+        return `<rect x="${i * 5}" y="${18 - bh}" width="3" height="${bh}" rx="1" fill="#6366f1" opacity="0.8"/>`;
+      }).join("");
+      return `<svg width="58" height="18" viewBox="0 0 58 18" aria-hidden="true">${bars}</svg>`;
+    }
+
+    // =========================================================================
+    // AUTOCOMPLETE BATCHING & DEMO FALLBACK
+    // =========================================================================
+    function buildQueryBatch(seed, depth = "standard") {
+      const s = seed.trim();
+      const queries = [{ query: s, weight: 3.0 }];
+      for (const ch of "abcdefghijklmnopqrstuvwxyz") queries.push({ query: `${s} ${ch}`, weight: 1.5 });
+      [`how to ${s}`, `what is ${s}`, `kaise ${s}`, `kya ${s}`, `best ${s}`, `free ${s}`, `${s} kaise`, `${s} kya hai`]
+        .forEach((q) => queries.push({ query: q, weight: 2.0 }));
+
+      if (depth === "deep") {
+        "0123456789".split("").forEach((d) => queries.push({ query: `${s} ${d}`, weight: 1.2 }));
+        [`${s} vs`, `${s} for`, `${s} without`, `${s} in hindi`, `${s} price`, `${s} review`, `${s} online`, `${s} app`, `${s} alternative`, `${s} ke fayde`, `${s} ke bina`, `why ${s}`, `top ${s}`]
+          .forEach((q) => queries.push({ query: q, weight: 1.8 }));
+      }
+      return queries;
+    }
+
+    function getMarketParams() {
+      const val = $("regionSelect").value;
+      if (val === "in-hi") return { gl: "in", hl: "hi", key: "in-hi" };
+      if (val === "us-en") return { gl: "us", hl: "en", key: "us-en" };
+      return { gl: "in", hl: "en", key: "in-en" };
+    }
+
+    async function fetchSuggestions(queryStr, platform, signal, customSeed = null) {
+      const { gl, hl, key } = getMarketParams();
+      const worker = state.workerUrl.trim();
+      if (!worker) {
+        return generateDemoSuggestions(queryStr, customSeed || $("seedInput").value.trim() || queryStr, platform, key);
+      }
+      const url = new URL(worker);
+      url.searchParams.set("q", queryStr);
+      url.searchParams.set("source", platform);
+      url.searchParams.set("gl", gl);
+      url.searchParams.set("hl", hl);
+      const res = await fetch(url.toString(), { signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (data && Array.isArray(data.suggestions)) return data.suggestions;
+      if (Array.isArray(data) && Array.isArray(data[1])) return data[1];
+      return [];
+    }
+
+    function generateDemoSuggestions(batchQuery, seed, platform, regionKey) {
+      const s = seed.toLowerCase();
+      const q = batchQuery.toLowerCase();
+      const isYT = platform === "youtube";
+      const isHinglish = regionKey === "in-hi" || /\b(kaise|kya|se|paise|kar|kare|hai|mein)\b/i.test(s);
+      const isUS = regionKey === "us-en";
+
+      if (q === s) {
+        return [
+          s, `${s} ${isUS ? "guide" : "in india"}`, `${s} ${isYT ? "full tutorial" : "online"}`,
+          `${s} ${isHinglish ? "kaise kare" : "for beginners"}`, `${s} ${isHinglish ? "kya hai" : "2026"}`,
+          `best ${s} ${isUS ? "2026" : "in india 2026"}`, `free ${s} ${isYT ? "course" : "tool"}`, `${s} review`
+        ];
+      }
+      if (q.startsWith("how to ")) return [`how to ${s} step by step`, `how to ${s} for free`, `how to ${s} for beginners`];
+      if (q.startsWith("what is ")) return [`what is ${s} and how it works`, `what is ${s} in hindi`];
+      if (q.startsWith("why ")) return [`why ${s} is important`, `why ${s} fails for beginners`];
+      if (q.startsWith("top ")) return [`top ${s} websites in india`, `top 10 ${s} tools 2026`];
+      if (q.startsWith("kaise ")) return [`kaise ${s} kare mobile se`, `kaise ${s} start kare`];
+      if (q.startsWith("kya ")) return [`kya ${s} safe hai`, `kya ${s} free hai`];
+      if (q.startsWith("best ")) return [`best ${s} app in india`, `best ${s} for students`, `best ${s} alternative`];
+      if (q.startsWith("free ")) return [`free ${s} website`, `free ${s} online tool`];
+      if (q.endsWith(" kaise")) return [`${s} kaise kare`, `${s} kaise use kare in hindi`, `${s} kaise check kare`];
+      if (q.endsWith(" kya hai")) return [`${s} kya hai in hindi`, `${s} kya hai full details`];
+      if (q.endsWith(" vs")) return [`${s} vs alternatives`, `${s} vs traditional options`];
+      if (q.endsWith(" for")) return [`${s} for beginners`, `${s} for students in india`];
+      if (q.endsWith(" without")) return [`${s} without investment`, `${s} without experience`];
+      if (q.endsWith(" ke fayde")) return [`${s} ke fayde aur nuksan`, `${s} ke fayde in hindi`];
+      if (q.endsWith(" ke bina")) return [`${s} ke bina kaise kare`];
+
+      const suffixMap = {
+        a: [`${s} app`, `${s} alternatives`], b: [`${s} benefits`, `${s} beginners guide`],
+        c: [`${s} calculator`, `${s} cost in india`], d: [`${s} details in hindi`, `${s} download`],
+        e: [`${s} examples`, `${s} explained`], f: [`${s} for beginners`, `${s} features`],
+        g: [`${s} guide 2026`, `${s} growth tips`], h: [`${s} hindi mein`, `${s} how it works`],
+        i: [`${s} in india`, `${s} ideas`], j: [`${s} jankari`, `${s} jobs`],
+        k: [`${s} kaise kare`, `${s} ke fayde`], l: [`${s} login`, `${s} list 2026`],
+        m: [`${s} mobile se`, `${s} meaning in hindi`], n: [`${s} new update`, `${s} notes`],
+        o: [`${s} online`, `${s} official portal`], p: [`${s} price in india`, `${s} pros and cons`],
+        q: [`${s} questions and answers`], r: [`${s} review`, `${s} rules in india`],
+        s: [`${s} step by step`, `${s} se paise kaise kamaye`], t: [`${s} tips`, `${s} tutorial for beginners`],
+        u: [`${s} under 15000`, `${s} use kaise kare`], v: [`${s} vs alternatives`, `${s} video`],
+        w: [`${s} website`, `${s} without investment`], x: [`${s} xml`],
+        y: [`${s} youtube`, `${s} yojana`], z: [`${s} zero to hero`],
+        "0": [`${s} 0 investment`], "1": [`${s} 1000 per month`], "2": [`${s} 2026 update`],
+        "5": [`${s} 5 year return`], "10": [`${s} 10000 budget`]
+      };
+      const tok = q.split(" ").pop();
+      const found = suffixMap[tok] || [`${q} guide`, `${q} in india`];
+      return isYT ? found.map((x, i) => (i === 0 ? `${x} video` : x)) : found;
+    }
+
+    function enrichKeywordEntries(keywordMap) {
+      return Array.from(keywordMap.values())
+        .sort((a, b) => b.score - a.score)
+        .map((entry, idx) => {
+          const wordCount = entry.keyword.trim().split(/\s+/).filter(Boolean).length;
+          const isQuestion = QUESTION_RE.test(entry.keyword);
+          const intent = detectIntent(entry.keyword);
+          return {
+            id: `kw-${idx}`,
+            rank: idx + 1,
+            keyword: entry.keyword,
+            wordCount,
+            isQuestion,
+            intent,
+            score: Math.round(entry.score),
+            ...estimateMetrics(entry.keyword, entry.score, wordCount, intent, isQuestion)
+          };
+        });
+    }
+
+    // =========================================================================
+    // MAIN KEYWORD SCAN
+    // =========================================================================
+    async function runScan(seed) {
+      if (state.isScanning) return;
+      state.isScanning = true;
+      state.abortController = new AbortController();
+      state.seed = seed;
+      state.rawKeywords = [];
+      state.selectedIds.clear();
+      state.activeCluster = "all";
+      resetFiltersState(false);
+
+      $("findBtn").disabled = true;
+      $("btnSpinner").classList.remove("hidden");
+      $("btnText").textContent = "Scanning...";
+      $("stopBtn").classList.remove("hidden");
+      $("progressContainer").classList.remove("hidden");
+      $("magicEmptyPrompt").classList.add("hidden");
+      $("magicDashboard").classList.remove("hidden");
+
+      const batch = buildQueryBatch(seed, $("depthSelect").value);
+      const total = batch.length;
+      const keywordMap = new Map();
+
+      try {
+        for (let i = 0; i < total; i++) {
+          if (state.abortController.signal.aborted) break;
+          const item = batch[i];
+          const pct = Math.round(((i + 1) / total) * 100);
+          $("progressLabel").textContent = `Scanning A-Z suggestions: ${i + 1}/${total} ("${item.query}")`;
+          $("progressPercent").textContent = `${pct}%`;
+          $("progressBar").style.width = `${pct}%`;
+
+          try {
+            const sugs = await fetchSuggestions(item.query, state.platform, state.abortController.signal);
+            sugs.forEach((raw, posIdx) => {
+              if (typeof raw !== "string") return;
+              const cleaned = raw.trim().replace(/\s+/g, " ");
+              if (!cleaned) return;
+              const norm = cleaned.toLowerCase();
+              const posScore = Math.max(1, 12 - posIdx) * item.weight;
+              if (keywordMap.has(norm)) keywordMap.get(norm).score += posScore * 0.5;
+              else keywordMap.set(norm, { keyword: cleaned, score: posScore });
+            });
+            if (i === 0 || i % 4 === 0 || i === total - 1) {
+              state.rawKeywords = enrichKeywordEntries(keywordMap);
+              renderMagicWorkspace();
+            }
+          } catch (err) {
+            if (err.name === "AbortError") break;
+          }
+          if (i < total - 1 && !state.abortController.signal.aborted) await sleep(REQUEST_DELAY_MS);
+        }
+
+        state.rawKeywords = enrichKeywordEntries(keywordMap);
+        renderMagicWorkspace();
+        renderOverviewDashboard();
+        $("briefTargetKw").value = seed;
+        $("compareSeedInput").value = seed;
+        renderContentBrief(seed);
+        showToast(`Extracted ${state.rawKeywords.length} unique keywords!`);
+      } finally {
+        state.isScanning = false;
+        $("findBtn").disabled = false;
+        $("btnSpinner").classList.add("hidden");
+        $("btnText").textContent = "Find Keywords";
+        $("stopBtn").classList.add("hidden");
+        $("progressLabel").textContent = `Scan complete — ${state.rawKeywords.length} unique keywords ready.`;
+      }
+    }
+
+    // =========================================================================
+    // KEYWORD MAGIC TOOL RENDERING
+    // =========================================================================
+    const STOP_WORDS = new Set(["the","and","for","with","from","that","this","are","was","your","you","can","into","hai","hain","mein","kar","kare","aur","nahi","par","se","ko","ka","ki","ke"]);
+
+    function renderClusters() {
+      const seedTokens = new Set(state.seed.toLowerCase().split(/\s+/));
+      const map = new Map();
+      state.rawKeywords.forEach((item) => {
+        const seen = new Set();
+        item.keyword.toLowerCase().split(/\s+/).forEach((tok) => {
+          if (tok.length < 2 || STOP_WORDS.has(tok) || seedTokens.has(tok) || seen.has(tok)) return;
+          seen.add(tok);
+          if (!map.has(tok)) map.set(tok, { term: tok, count: 0, totalKd: 0 });
+          const g = map.get(tok);
+          g.count++;
+          g.totalKd += item.kd;
+        });
+      });
+
+      const clusters = Array.from(map.values()).filter((g) => g.count >= 2).sort((a, b) => b.count - a.count).slice(0, 22);
+      $("clusterTotalCount").textContent = `${clusters.length} groups`;
+      const listEl = $("clusterList");
+      listEl.innerHTML = "";
+
+      const makeBtn = (term, label, count, avgKd) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = state.activeCluster === term
+          ? "w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200"
+          : "w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs text-slate-700 hover:bg-slate-50 transition";
+        const l = document.createElement("span");
+        l.className = "truncate capitalize";
+        l.textContent = label;
+        const r = document.createElement("span");
+        r.className = "flex items-center gap-1.5 shrink-0";
+        r.innerHTML = `<span class="text-[11px] text-slate-400">${avgKd ? `KD ${avgKd}%` : ""}</span><span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 font-semibold">${count}</span>`;
+        btn.append(l, r);
+        btn.addEventListener("click", () => { state.activeCluster = term; renderMagicWorkspace(); });
+        return btn;
+      };
+
+      listEl.appendChild(makeBtn("all", "All Keywords", state.rawKeywords.length, null));
+      clusters.forEach((c) => listEl.appendChild(makeBtn(c.term, c.term, c.count, Math.round(c.totalKd / c.count))));
+    }
+
+    function getFilteredKeywords() {
+      const q = state.filterQuery.trim().toLowerCase();
+      const inc = state.includeTerms.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+      const exc = state.excludeTerms.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+
+      const filtered = state.rawKeywords.filter((item) => {
+        const kwL = item.keyword.toLowerCase();
+        if (state.activeCluster !== "all" && !kwL.split(/\s+/).includes(state.activeCluster)) return false;
+        if (state.activeTab === "questions" && !item.isQuestion) return false;
+        if (state.activeTab === "longtail" && item.wordCount < 4) return false;
+        if (q && !kwL.includes(q)) return false;
+        if (state.intentFilter !== "all" && item.intent !== state.intentFilter) return false;
+        if (state.kdFilter === "very-easy" && item.kd > 14) return false;
+        if (state.kdFilter === "easy" && item.kd > 29) return false;
+        if (state.kdFilter === "possible" && (item.kd < 30 || item.kd > 49)) return false;
+        if (state.kdFilter === "hard" && item.kd < 50) return false;
+        if (state.wordCountFilter === "1-2" && item.wordCount > 2) return false;
+        if (state.wordCountFilter === "3" && item.wordCount !== 3) return false;
+        if (state.wordCountFilter === "4+" && item.wordCount < 4) return false;
+        if (inc.length && !inc.some((t) => kwL.includes(t))) return false;
+        if (exc.length && exc.some((t) => kwL.includes(t))) return false;
+        return true;
+      });
+
+      const dir = state.sortDir === "asc" ? 1 : -1;
+      filtered.sort((a, b) => typeof a[state.sortBy] === "string" ? a[state.sortBy].localeCompare(b[state.sortBy]) * dir : (a[state.sortBy] - b[state.sortBy]) * dir);
+      return filtered;
+    }
+
+    function renderMagicWorkspace() {
+      $("badgeMagicCount").textContent = state.rawKeywords.length;
+      $("countAll").textContent = state.rawKeywords.length;
+      $("countQuestions").textContent = state.rawKeywords.filter((k) => k.isQuestion).length;
+      $("countLongtail").textContent = state.rawKeywords.filter((k) => k.wordCount >= 4).length;
+
+      renderClusters();
+      const filtered = getFilteredKeywords();
+      const tbody = $("keywordTableBody");
+      tbody.innerHTML = "";
+
+      if (filtered.length === 0) {
+        $("emptyFilterState").classList.remove("hidden");
+      } else {
+        $("emptyFilterState").classList.add("hidden");
+        const frag = document.createDocumentFragment();
+        filtered.forEach((item) => {
+          const tr = document.createElement("tr");
+          tr.className = "hover:bg-indigo-50/40 transition";
+
+          const tdCheck = document.createElement("td");
+          tdCheck.className = "py-2.5 pl-4 pr-2";
+          tdCheck.innerHTML = `<input type="checkbox" ${state.selectedIds.has(item.id) ? "checked" : ""} data-id="${item.id}" class="row-checkbox w-4 h-4 rounded border-slate-300 text-indigo-600 cursor-pointer" />`;
+
+          const tdKw = document.createElement("td");
+          tdKw.className = "py-2.5 px-2 font-medium text-slate-800";
+          const kwSpan = document.createElement("span");
+          kwSpan.textContent = item.keyword;
+          tdKw.appendChild(kwSpan);
+          if (item.isQuestion) {
+            const qb = document.createElement("span");
+            qb.className = "ml-1.5 px-1.5 py-0.5 text-[10px] font-bold rounded bg-amber-50 text-amber-700 border border-amber-200";
+            qb.textContent = "?";
+            tdKw.appendChild(qb);
+          }
+
+          const ib = getIntentBadge(item.intent);
+          const tdIntent = document.createElement("td");
+          tdIntent.className = "py-2.5 px-2";
+          tdIntent.innerHTML = `<span title="${item.intent}" class="inline-flex items-center justify-center w-6 h-6 rounded-md text-xs font-bold border ${ib.cls}">${ib.code}</span>`;
+
+          const tdVol = document.createElement("td");
+          tdVol.className = "py-2.5 px-2 font-semibold text-slate-700";
+          tdVol.textContent = formatVolume(item.estVolume);
+
+          const tdTrend = document.createElement("td");
+          tdTrend.className = "py-2.5 px-2 hidden md:table-cell";
+          tdTrend.innerHTML = buildSparklineSvg(item.trend);
+
+          const kdStyle = getKdBadgeStyle(item.kd);
+          const tdKd = document.createElement("td");
+          tdKd.className = "py-2.5 px-2";
+          tdKd.innerHTML = `<span title="${kdStyle.label}" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-semibold ${kdStyle.bg} ${kdStyle.text}"><span class="w-1.5 h-1.5 rounded-full ${kdStyle.dot}"></span>${item.kd}%</span>`;
+
+          const tdCpc = document.createElement("td");
+          tdCpc.className = "py-2.5 px-2 text-slate-600 hidden sm:table-cell";
+          tdCpc.textContent = `₹${item.cpc}`;
+
+          const tdWords = document.createElement("td");
+          tdWords.className = "py-2.5 px-2 hidden lg:table-cell";
+          tdWords.innerHTML = `<span class="px-2 py-0.5 rounded-full text-xs ${item.wordCount >= 4 ? "bg-emerald-50 text-emerald-700" : "bg-slate-100 text-slate-600"}">${item.wordCount}</span>`;
+
+          const tdAct = document.createElement("td");
+          tdAct.className = "py-2.5 pl-2 pr-4 text-right whitespace-nowrap";
+          const briefBtn = document.createElement("button");
+          briefBtn.type = "button";
+          briefBtn.className = "brief-single-btn p-1 rounded text-slate-400 hover:text-indigo-600 mr-1";
+          briefBtn.title = "Generate Content Brief";
+          briefBtn.dataset.keyword = item.keyword;
+          briefBtn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>`;
+          const copyBtn = document.createElement("button");
+          copyBtn.type = "button";
+          copyBtn.className = "copy-single-btn p-1 rounded text-slate-400 hover:text-indigo-600";
+          copyBtn.title = "Copy Keyword";
+          copyBtn.dataset.keyword = item.keyword;
+          copyBtn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>`;
+          tdAct.append(briefBtn, copyBtn);
+
+          tr.append(tdCheck, tdKw, tdIntent, tdVol, tdTrend, tdKd, tdCpc, tdWords, tdAct);
+          frag.appendChild(tr);
+        });
+        tbody.appendChild(frag);
+      }
+      updateSelectionControls(filtered);
+    }
+
+    function updateSelectionControls(filtered = getFilteredKeywords()) {
+      $("selectedCountBadge").textContent = `${state.selectedIds.size} selected`;
+      const visibleSel = filtered.filter((k) => state.selectedIds.has(k.id)).length;
+      $("selectAllCheckbox").checked = filtered.length > 0 && visibleSel === filtered.length;
+      $("selectAllCheckbox").indeterminate = visibleSel > 0 && visibleSel < filtered.length;
+    }
+
+    function resetFiltersState(rerender = true) {
+      state.activeTab = "all"; state.activeCluster = "all"; state.filterQuery = "";
+      state.intentFilter = "all"; state.kdFilter = "all"; state.wordCountFilter = "all";
+      state.includeTerms = ""; state.excludeTerms = "";
+      $("filterInput").value = ""; $("intentFilter").value = "all"; $("kdFilter").value = "all";
+      $("wordCountFilter").value = "all"; $("includeFilter").value = ""; $("excludeFilter").value = "";
+      updateFilterTabUI();
+      if (rerender) renderMagicWorkspace();
+    }
+
+    function updateFilterTabUI() {
+      document.querySelectorAll(".filter-tab").forEach((b) => {
+        b.className = b.dataset.tab === state.activeTab
+          ? "filter-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white shadow-sm"
+          : "filter-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-50";
+      });
+    }
+
+    // =========================================================================
+    // WEBSITE & COMPETITOR KEYWORD + POSITION COMPARE (BEGINNER ENGINE)
+    // =========================================================================
+    function cleanDomain(input) {
+      return input.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0];
+    }
+
+    function extractHost(urlStr) {
+      try { return new URL(urlStr).hostname.replace(/^www\./, "").toLowerCase(); }
+      catch { return ""; }
+    }
+
+    async function checkLiveSerperPositions(keyword, myDom, compDom) {
+      const { gl, hl } = getMarketParams();
+      const res = await fetch("https://google.serper.dev/search", {
+        method: "POST",
+        headers: { "X-API-KEY": state.serperKey.trim(), "Content-Type": "application/json" },
+        body: JSON.stringify({ q: keyword, gl, hl, num: 20 })
+      });
+      if (!res.ok) {
+        let detail = ""; try { const j = await res.json(); detail = j.message || j.error || ""; } catch {}
+        throw new Error(`Serper API error (${res.status})${detail ? ": " + detail : ""}`);
+      }
+      const data = await res.json();
+      const organic = Array.isArray(data.organic) ? data.organic : [];
+      let myResult = null, compResult = null;
+      for (let i = 0; i < organic.length; i++) {
+        const host = extractHost(organic[i].link || "");
+        if (!myResult && (host === myDom || host.endsWith("." + myDom))) myResult = { pos: i + 1, link: organic[i].link || "", title: organic[i].title || "" };
+        if (!compResult && (host === compDom || host.endsWith("." + compDom))) compResult = { pos: i + 1, link: organic[i].link || "", title: organic[i].title || "" };
+      }
+      return { myPos: myResult?.pos ?? null, compPos: compResult?.pos ?? null, myUrl: myResult?.link || "", compUrl: compResult?.link || "", myTitle: myResult?.title || "", compTitle: compResult?.title || "", isLive: true };
+    }
+
+    function simulateSitePositions(keyword, myDom, compDom, kd) {
+      const hMy = hashString(myDom + "|" + keyword);
+      const hComp = hashString(compDom + "|" + keyword);
+      const myPos = (hMy % 10) < 4 ? null : Math.min(45, (hMy % 28) + 2 + Math.round(kd / 15));
+      const compPos = (hComp % 10) < 2 ? null : Math.min(35, (hComp % 18) + 1);
+      return { myPos, compPos, isLive: false };
+    }
+
+    async function runWebsiteCompare(myRaw, compRaw, seed) {
+      const myDom = cleanDomain(myRaw);
+      const compDom = cleanDomain(compRaw);
+      const domainOk = (d) => /^[a-z0-9.-]+\.[a-z]{2,}$/i.test(d) && !d.includes("..");
+      if (!domainOk(myDom) || !domainOk(compDom)) return showToast("Dono valid website domains daalein, jaise example.com.");
+      if (myDom === compDom) return showToast("Your website aur competitor website alag hone chahiye.");
+      if (!seed || !seed.trim()) return showToast("Niche / topic keyword zaroor daalein.");
+      state.lastCompareDomains = { mine: myDom, comp: compDom };
+      state.siteCompareFilter = "all";
+      const runBtn = $("runSiteCompareBtn");
+      runBtn.disabled = true; runBtn.textContent = "Analyzing...";
+      $("compareProgressWrap").classList.remove("hidden");
+      $("siteCompareResults").classList.remove("hidden");
+      $("compareOpportunityDetails").classList.add("hidden");
+      $("thMySite").textContent = `${myDom} Pos`;
+      $("thCompSite").textContent = `${compDom} Pos`;
+      $("siteCompareBody").innerHTML = "";
+      state.siteCompareRows = [];
+      try {
+        // Build a wider candidate set from the current keyword research plus autocomplete variations.
+        const map = new Map();
+        const addCandidate = (value, score = 10) => {
+          const keyword = String(value || "").trim().replace(/\s+/g, " ");
+          if (!keyword || keyword.length < 2) return;
+          const key = keyword.toLowerCase();
+          if (!map.has(key)) map.set(key, { keyword, score });
+        };
+        if (state.rawKeywords.length && state.seed.toLowerCase() === seed.trim().toLowerCase()) {
+          state.rawKeywords.forEach((k, i) => addCandidate(k.keyword, 40 - i));
+        }
+        const queryBatch = [seed.trim(), `${seed} a`, `${seed} b`, `${seed} c`, `how to ${seed}`, `best ${seed}`, `free ${seed}`, `${seed} in hindi`, `${seed} price`, `${seed} vs`, `${seed} alternatives`, `${seed} online`];
+        for (let i = 0; i < queryBatch.length; i++) {
+          $("compareProgressLabel").textContent = `Discovering keyword ideas (${i + 1}/${queryBatch.length})...`;
+          const pct = Math.round(((i + 1) / queryBatch.length) * 25);
+          $("compareProgressPct").textContent = `${pct}%`; $("compareProgressBar").style.width = `${pct}%`;
+          try {
+            const suggestions = await fetchSuggestions(queryBatch[i], "google", undefined, seed);
+            (Array.isArray(suggestions) ? suggestions : []).forEach((v, idx) => addCandidate(v, 30 - i - idx / 10));
+          } catch (e) { console.warn("Keyword suggestion batch failed:", e); }
+        }
+        // Keep a useful breadth without sending an uncontrolled number of paid SERP requests.
+        let kwPool = enrichKeywordEntries(map).slice(0, state.serperKey.trim() ? 20 : 30);
+        if (!kwPool.length) addCandidate(seed.trim(), 100);
+        kwPool = enrichKeywordEntries(map).slice(0, state.serperKey.trim() ? 20 : 30);
+        const useLive = Boolean(state.serperKey.trim());
+        const rows = [];
+        const checkLimit = kwPool.length;
+        for (let i = 0; i < checkLimit; i++) {
+          const kwObj = kwPool[i];
+          const pct = 25 + Math.round(((i + 1) / checkLimit) * 75);
+          $("compareProgressLabel").textContent = useLive ? `Live SERP check (${i + 1}/${checkLimit}): ${kwObj.keyword}` : `Demo comparison (${i + 1}/${checkLimit}): ${kwObj.keyword}`;
+          $("compareProgressPct").textContent = `${pct}%`; $("compareProgressBar").style.width = `${pct}%`;
+          let posResult;
+          if (useLive) {
+            // Do not silently convert API failures into fake rankings.
+            posResult = await checkLiveSerperPositions(kwObj.keyword, myDom, compDom);
+          } else {
+            posResult = simulateSitePositions(kwObj.keyword, myDom, compDom, kwObj.kd);
+          }
+          let status = "unranked", tip = "Dono domains top 20 mein nahi mile. Is keyword ko abhi confirmed competitor gap na samjhein.";
+          if (posResult.myPos && posResult.compPos) {
+            if (posResult.myPos < posResult.compPos) { status = "winning"; tip = `Aap #${posResult.myPos} par hain aur competitor #${posResult.compPos} par. Position maintain karein.`; }
+            else if (posResult.compPos < posResult.myPos) { status = "behind"; tip = `Competitor #${posResult.compPos} par aur aap #${posResult.myPos} par hain. Page intent, title, content depth aur internal links improve karein.`; }
+            else { status = "winning"; tip = `Dono ki position #${posResult.myPos} hai. Content ko behtar bana kar aage niklein.`; }
+          } else if (!posResult.myPos && posResult.compPos) {
+            status = "missing"; tip = `Confirmed gap: competitor #${posResult.compPos} par hai, aap top 20 mein nahi. Is topic par relevant page banayein ya existing page ko improve karein.`;
+          } else if (posResult.myPos && !posResult.compPos) {
+            status = "winning"; tip = `Aap #${posResult.myPos} par rank kar rahe hain; competitor top 20 mein nahi mila.`;
+          }
+          rows.push({ keyword: kwObj.keyword, kd: kwObj.kd, intent: kwObj.intent, wordCount: kwObj.wordCount, myPos: posResult.myPos, compPos: posResult.compPos, myUrl: posResult.myUrl || "", compUrl: posResult.compUrl || "", myTitle: posResult.myTitle || "", compTitle: posResult.compTitle || "", isLive: posResult.isLive, status, tip });
+          if (useLive && i < checkLimit - 1) await sleep(180);
+        }
+        state.siteCompareRows = rows;
+        renderSiteCompareResults();
+        $("compareProgressLabel").textContent = useLive ? `Live comparison complete: ${rows.length} keyword checks.` : `Demo estimate ready: ${rows.length} ideas. Live verified nahi hai; Serper API key add karein.`;
+      } catch (err) {
+        console.error("Website competitor comparison failed:", err);
+        $("compareProgressLabel").textContent = `Comparison ruk gaya: ${err.message}`;
+        showToast(`Comparison complete nahi hua: ${err.message}`);
+        if (state.siteCompareRows.length) renderSiteCompareResults();
+      } finally {
+        runBtn.disabled = false; runBtn.textContent = "Compare & Check Rank";
+      }
+    }
+
+    function renderSiteCompareResults() {
+      const rows = state.siteCompareRows;
+      $("cmpWinCount").textContent = rows.filter((r) => r.status === "winning").length;
+      $("cmpBehindCount").textContent = rows.filter((r) => r.status === "behind").length;
+      $("cmpMissingCount").textContent = rows.filter((r) => r.status === "missing").length;
+
+      const myRanked = rows.filter((r) => r.myPos !== null);
+      const compRanked = rows.filter((r) => r.compPos !== null);
+      const avgMy = myRanked.length ? "#" + Math.round(myRanked.reduce((s, r) => s + r.myPos, 0) / myRanked.length) : "—";
+      const avgComp = compRanked.length ? "#" + Math.round(compRanked.reduce((s, r) => s + r.compPos, 0) / compRanked.length) : "—";
+      $("cmpAvgPos").textContent = `${avgMy} vs ${avgComp}`;
+      $("cmpAvgDomains").textContent = `${state.lastCompareDomains.mine} vs ${state.lastCompareDomains.comp}`;
+
+      const filtered = rows.filter((r) => state.siteCompareFilter === "all" || r.status === state.siteCompareFilter);
+      const tbody = $("siteCompareBody");
+      tbody.innerHTML = "";
+
+      const badgePos = (pos, isLive) => {
+        if (!pos) return `<span class="text-xs text-slate-400">Not in Top ${isLive ? "20" : "45"}</span>`;
+        const cls = pos <= 3 ? "bg-emerald-100 text-emerald-800" : pos <= 10 ? "bg-indigo-100 text-indigo-800" : "bg-slate-100 text-slate-700";
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-md text-xs font-bold ${cls}">#${pos}${isLive ? "" : "*"}</span>`;
+      };
+
+      const statusBadge = {
+        winning: `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">🏆 Winning</span>`,
+        behind: `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">⚠️ Behind</span>`,
+        missing: `<button type="button" data-open-opportunity class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100">🎯 Opportunity · Details</button>`,
+        unranked: `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600 border border-slate-200">Not found in Top 20</span>`
+      };
+
+      filtered.forEach((r) => {
+        const kdStyle = getKdBadgeStyle(r.kd);
+        const liveUrl = `https://www.google.co.in/search?q=${encodeURIComponent(r.keyword)}&gl=in`;
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-slate-50 transition";
+        tr.dataset.keyword = r.keyword;
+        tr.innerHTML = `
+          <td class="py-3 px-4 font-semibold text-slate-800"></td>
+          <td class="py-3 px-3"><span class="px-2 py-0.5 rounded-full text-xs font-semibold ${kdStyle.bg} ${kdStyle.text}">${r.kd}%</span></td>
+          <td class="py-3 px-3">${badgePos(r.myPos, r.isLive)}</td>
+          <td class="py-3 px-3">${badgePos(r.compPos, r.isLive)}</td>
+          <td class="py-3 px-3">
+            <div class="flex flex-col gap-1">
+              <span>${statusBadge[r.status] || ""}</span>
+              <span class="text-[11px] text-slate-500"></span>
+            </div>
+          </td>
+          <td class="py-3 px-4 text-right whitespace-nowrap">
+            <a href="${liveUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-xs font-semibold text-indigo-700 transition">
+              Check Live ↗
+            </a>
+          </td>
+        `;
+        tr.children[0].textContent = r.keyword;
+        tr.children[4].querySelector("span.text-slate-500").textContent = r.tip;
+        tbody.appendChild(tr);
+      });
+      tbody.querySelectorAll("[data-open-opportunity]").forEach((btn) => btn.addEventListener("click", (ev) => {
+        const row = ev.currentTarget.closest("tr");
+        const item = state.siteCompareRows.find((x) => x.keyword === row?.dataset.keyword);
+        if (item) showCompareOpportunityDetails(item);
+      }));
+    }
+
+    function showCompareOpportunityDetails(item) {
+      const box = $("compareOpportunityDetails");
+      const safe = escapeHtml;
+      const action = item.status === "missing"
+        ? "Competitor ke ranking page ko dekhein, search intent match karein, usse zyada complete aur original content banayein. Existing relevant page ho to naya duplicate page banane ke bajaye usi ko update karein."
+        : item.status === "behind"
+          ? "Apne ranking page ka title, H1, topical coverage, FAQs, internal links aur page experience competitor ke page se compare karein."
+          : item.status === "winning"
+            ? "Current ranking ko monitor karein; content freshness, internal links aur useful supporting sections maintain karein."
+            : "Dono sites top 20 mein nahi mile. Isse confirmed missing keyword nahi maana ja sakta; pehle keyword demand aur relevance verify karein.";
+      box.innerHTML = `<div class="flex items-start justify-between gap-3"><div><p class="text-[11px] uppercase tracking-wider font-bold text-indigo-700">Keyword Opportunity Detail</p><h3 class="text-lg font-extrabold text-slate-900 mt-1">${safe(item.keyword)}</h3></div><button type="button" id="closeCompareDetails" class="px-3 py-1 rounded-lg bg-white border border-indigo-200 text-xs font-semibold">Close</button></div><div class="grid grid-cols-2 sm:grid-cols-4 gap-2"><div class="bg-white rounded-xl p-3"><p class="text-[11px] text-slate-500">Status</p><b class="text-sm">${safe(item.status.toUpperCase())}</b></div><div class="bg-white rounded-xl p-3"><p class="text-[11px] text-slate-500">Your position</p><b class="text-sm">${item.myPos ? "#" + item.myPos : "Not in Top 20"}</b></div><div class="bg-white rounded-xl p-3"><p class="text-[11px] text-slate-500">Competitor position</p><b class="text-sm">${item.compPos ? "#" + item.compPos : "Not in Top 20"}</b></div><div class="bg-white rounded-xl p-3"><p class="text-[11px] text-slate-500">Intent / Est. KD</p><b class="text-sm">${safe(item.intent || "—")} / ${Number(item.kd) || 0}%</b></div></div><div class="bg-white rounded-xl p-3"><p class="text-xs font-bold text-slate-700">What this result means</p><p class="text-sm text-slate-600 mt-1">${safe(item.tip)}</p><p class="text-xs font-bold text-slate-700 mt-3">Recommended next action</p><p class="text-sm text-slate-600 mt-1">${safe(action)}</p></div><div class="flex flex-wrap gap-2">${item.compUrl ? `<a class="px-3 py-2 rounded-lg bg-white border border-indigo-200 text-indigo-700 text-xs font-semibold" target="_blank" rel="noopener noreferrer" href="${safe(item.compUrl)}">Open competitor ranking page ↗</a>` : ""}${item.myUrl ? `<a class="px-3 py-2 rounded-lg bg-white border border-indigo-200 text-indigo-700 text-xs font-semibold" target="_blank" rel="noopener noreferrer" href="${safe(item.myUrl)}">Open your ranking page ↗</a>` : ""}<a class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold" target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent(item.keyword)}">Google SERP ↗</a></div><p class="text-[11px] text-slate-500">Live result Google SERP ke top 20 organic results par based hai. Yeh complete competitor keyword database, search volume ya guaranteed ranking report nahi hai.</p>`;
+      box.classList.remove("hidden");
+      $("closeCompareDetails").addEventListener("click", () => box.classList.add("hidden"));
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    // =========================================================================
+    // OVERVIEW, TOPIC GAP, SAVED LISTS, CONTENT BRIEF
+    // =========================================================================
+    function renderOverviewDashboard() {
+      const kws = state.rawKeywords;
+      if (!kws.length) return;
+      $("overviewEmpty").classList.add("hidden");
+      $("overviewContent").classList.remove("hidden");
+
+      const avgKd = Math.round(kws.reduce((s, k) => s + k.kd, 0) / kws.length);
+      const kdStyle = getKdBadgeStyle(avgKd);
+      const longPct = Math.round((kws.filter((k) => k.wordCount >= 4).length / kws.length) * 100);
+
+      $("ovVolume").textContent = `${formatVolume(kws[0]?.estVolume || 0)}*`;
+      $("ovVolumeSub").textContent = `Seed "${state.seed}" est. interest`;
+      $("ovKd").textContent = `${avgKd}%`;
+      $("ovKdLabel").textContent = kdStyle.label;
+      $("ovKdLabel").className = `text-xs font-semibold px-2 py-0.5 rounded-full ${kdStyle.bg} ${kdStyle.text}`;
+      $("ovKdBar").style.width = `${avgKd}%`;
+      $("ovKdBar").className = `h-2 rounded-full ${kdStyle.dot}`;
+      $("ovTotal").textContent = kws.length;
+      $("ovLongtailShare").textContent = `${longPct}% long-tail (4+ words)`;
+
+      const counts = { Informational: 0, Commercial: 0, Transactional: 0, Navigational: 0 };
+      kws.forEach((k) => (counts[k.intent] = (counts[k.intent] || 0) + 1));
+      $("ovIntent").textContent = Object.entries(counts).sort((a, b) => b[1] - a[1])[0][0];
+      const colors = { Informational: "bg-blue-500", Commercial: "bg-amber-400", Transactional: "bg-emerald-500", Navigational: "bg-purple-500" };
+      $("ovIntentBar").innerHTML = Object.entries(counts).map(([k, v]) => `<div style="width:${(v / kws.length) * 100}%" class="${colors[k]}"></div>`).join("");
+      $("ovIntentLegend").textContent = `I:${counts.Informational} · C:${counts.Commercial} · T:${counts.Transactional} · N:${counts.Navigational}`;
+
+      const fillUl = (id, list) => {
+        const ul = $(id); ul.innerHTML = "";
+        list.slice(0, 6).forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "flex justify-between gap-2 py-1 border-b border-slate-100 last:border-0";
+          const s = document.createElement("span"); s.className = "truncate text-slate-700"; s.textContent = item.keyword;
+          const b = document.createElement("span"); b.className = "text-xs font-semibold text-slate-500 shrink-0"; b.textContent = `KD ${item.kd}%`;
+          li.append(s, b); ul.appendChild(li);
+        });
+      };
+      fillUl("ovTopVariations", kws);
+      fillUl("ovTopQuestions", kws.filter((k) => k.isQuestion));
+
+      const qEnc = encodeURIComponent(state.seed);
+      $("ovSerpLinks").innerHTML = [
+        { label: "Google Live SERP (India)", url: `https://www.google.co.in/search?q=${qEnc}&gl=in` },
+        { label: "Low-Competition Check (allintitle:)", url: `https://www.google.co.in/search?q=allintitle:${qEnc}` },
+        { label: "YouTube Live Search Results", url: `https://www.youtube.com/results?search_query=${qEnc}` },
+        { label: "Google Trends (India)", url: `https://trends.google.com/trends/explore?geo=IN&q=${qEnc}` }
+      ].map((l) => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3 py-2 rounded-xl border border-slate-200 hover:bg-indigo-50/40 text-xs font-semibold text-slate-700"><span>${l.label}</span><span class="text-indigo-600">↗</span></a>`).join("");
+    }
+
+    async function runGapAnalysis(seedA, seedB) {
+      $("runGapBtn").disabled = true; $("runGapBtn").textContent = "Comparing...";
+      const fetchTopicSet = async (seed) => {
+        const qs = [seed, `${seed} a`, `${seed} b`, `${seed} c`, `${seed} k`, `how to ${seed}`, `best ${seed}`, `${seed} kaise`];
+        const map = new Map();
+        for (const q of qs) {
+          const sugs = await fetchSuggestions(q, state.platform, undefined, seed);
+          sugs.forEach((s, idx) => {
+            const c = s.trim().replace(/\s+/g, " ");
+            if (c && !map.has(c.toLowerCase())) {
+              const wc = c.split(/\s+/).length;
+              map.set(c.toLowerCase(), { keyword: c, kd: estimateMetrics(c, 20 - idx, wc, detectIntent(c), QUESTION_RE.test(c)).kd });
+            }
+          });
+          await sleep(80);
+        }
+        return map;
+      };
+      try {
+        const [mapA, mapB] = await Promise.all([fetchTopicSet(seedA), fetchTopicSet(seedB)]);
+        const missing = [], shared = [], uniqueA = [];
+        mapB.forEach((v, k) => mapA.has(k) ? shared.push({ ...v, source: "Both A & B" }) : missing.push({ ...v, source: `Only in "${seedB}"` }));
+        mapA.forEach((v, k) => { if (!mapB.has(k)) uniqueA.push({ ...v, source: `Only in "${seedA}"` }); });
+        state.gapData = { missing, shared, uniqueA };
+        $("gapMissingCount").textContent = missing.length;
+        $("gapSharedCount").textContent = shared.length;
+        $("gapUniqueACount").textContent = uniqueA.length;
+        $("gapResults").classList.remove("hidden");
+        renderGapTable();
+      } finally {
+        $("runGapBtn").disabled = false; $("runGapBtn").textContent = "Compare Topics";
+      }
+    }
+
+    function renderGapTable() {
+      const list = state.gapData[state.activeGapTab] || [];
+      const tbody = $("gapTableBody");
+      tbody.innerHTML = "";
+      list.forEach((item) => {
+        const kdStyle = getKdBadgeStyle(item.kd);
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td class="py-2.5 px-4 font-medium text-slate-800"></td><td class="py-2.5 px-3 text-xs text-slate-500"></td><td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-xs font-semibold ${kdStyle.bg} ${kdStyle.text}">${item.kd}%</span></td><td class="py-2.5 px-4 text-right"><button type="button" class="gap-copy text-xs font-semibold text-indigo-600 hover:underline">Copy</button></td>`;
+        tr.children[0].textContent = item.keyword;
+        tr.children[1].textContent = item.source;
+        tr.querySelector(".gap-copy").addEventListener("click", () => copyText(item.keyword, `Copied "${item.keyword}"`));
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderSavedLists() {
+      const sel = $("savedListSelect");
+      const names = Object.keys(state.savedLists);
+      if (!names.includes(state.activeListName)) state.activeListName = names[0];
+      sel.innerHTML = "";
+      names.forEach((n) => {
+        const opt = document.createElement("option");
+        opt.value = n; opt.textContent = `${n} (${state.savedLists[n].length})`; opt.selected = n === state.activeListName;
+        sel.appendChild(opt);
+      });
+      const items = state.savedLists[state.activeListName] || [];
+      if (!items.length) {
+        $("savedListEmpty").classList.remove("hidden"); $("savedListTableWrap").classList.add("hidden");
+      } else {
+        $("savedListEmpty").classList.add("hidden"); $("savedListTableWrap").classList.remove("hidden");
+        const tbody = $("savedListBody"); tbody.innerHTML = "";
+        items.forEach((item, idx) => {
+          const kdStyle = getKdBadgeStyle(item.kd);
+          const tr = document.createElement("tr");
+          tr.innerHTML = `<td class="py-2.5 px-4 font-medium text-slate-800"></td><td class="py-2.5 px-3 text-xs text-slate-600">${item.intent}</td><td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-xs font-semibold ${kdStyle.bg} ${kdStyle.text}">${item.kd}%</span></td><td class="py-2.5 px-3 text-xs text-slate-600">${item.wordCount}</td><td class="py-2.5 px-4 text-right"><button type="button" class="rem-saved text-xs text-red-600 hover:underline">Remove</button></td>`;
+          tr.children[0].textContent = item.keyword;
+          tr.querySelector(".rem-saved").addEventListener("click", () => {
+            state.savedLists[state.activeListName].splice(idx, 1); persistSavedLists(); renderSavedLists();
+          });
+          tbody.appendChild(tr);
+        });
+      }
+      updateSavedBadge();
+    }
+
+    function renderContentBrief(targetKw) {
+      const kw = (targetKw || state.seed || "sip calculator").trim();
+      const qs = state.rawKeywords.filter((k) => k.isQuestion).slice(0, 6).map((k) => k.keyword);
+      const sec = state.rawKeywords.filter((k) => k.keyword.toLowerCase() !== kw.toLowerCase()).slice(0, 10).map((k) => k.keyword);
+      const h2s = qs.length ? qs : [`What is ${kw}? (${kw} Kya Hai)`, `How to Use ${kw} Step by Step`, `Benefits & Tips for ${kw}`, `${kw} FAQs (2026)`];
+      const t1 = `${kw.replace(/\b\w/g, (c) => c.toUpperCase())}: Complete Guide in 2026`;
+      const t2 = `${kw.replace(/\b\w/g, (c) => c.toUpperCase())} Kya Hai & Kaise Use Kare?`;
+      const meta = `Learn everything about ${kw} with step-by-step examples, FAQs, and tips in simple English & Hinglish (2026).`;
+
+      const out = $("briefOutput");
+      out.innerHTML = `
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+          <h3 class="font-bold text-slate-900 text-sm">1. Suggested H1 Titles &amp; Meta</h3>
+          <div class="space-y-1.5 text-xs text-slate-700">
+            <p><strong>H1 (English):</strong> ${escapeHtml(t1)}</p>
+            <p><strong>H1 (Hinglish):</strong> ${escapeHtml(t2)}</p>
+            <p><strong>Meta (${meta.length} chars):</strong> ${escapeHtml(meta)}</p>
+          </div>
+          <h3 class="font-bold text-slate-900 text-sm pt-2">2. Target Keywords</h3>
+          <div class="flex flex-wrap gap-1.5">${sec.map((s) => `<span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-xs">${escapeHtml(s)}</span>`).join("")}</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+          <h3 class="font-bold text-slate-900 text-sm">3. H2 / Video Chapters Outline</h3>
+          <ol class="list-decimal list-inside space-y-1.5 text-xs sm:text-sm text-slate-700">
+            <li>Introduction to ${escapeHtml(kw)}</li>
+            ${h2s.map((h) => `<li class="capitalize">${escapeHtml(h)}</li>`).join("")}
+            <li>Conclusion &amp; Next Steps</li>
+          </ol>
+        </div>
+      `;
+      out.dataset.markdown = `# SEO Brief: ${kw}\n\n## Titles\n- ${t1}\n- ${t2}\n\n## Meta Description\n${meta}\n\n## Outline\n- Introduction\n${h2s.map((h) => `- ${h}`).join("\n")}\n\n## Secondary Keywords\n${sec.join(", ")}`;
+    }
+
+    // =========================================================================
+    // CLIPBOARD, FILE DOWNLOAD & EVENT WIRING
+    // =========================================================================
+    async function copyText(text, msg) {
+      try { await navigator.clipboard.writeText(text); showToast(msg); }
+      catch {
+        const ta = document.createElement("textarea"); ta.value = text;
+        document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta);
+        showToast(msg);
+      }
+    }
+
+    function downloadTextFile(content, filename, mimeType = "text/plain;charset=utf-8;") {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.style.display = "none";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      // Delay revocation so mobile browsers can begin the download reliably.
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    }
+
+    function exportCSV(headers, rows, filename) {
+      const esc = (v) => `"${String(v).replace(/"/g, '""')}"`;
+      const csv = "\uFEFF" + [headers, ...rows].map((r) => r.map(esc).join(",")).join("\r\n");
+      downloadTextFile(csv, filename, "text/csv;charset=utf-8;");
+      showToast(`Exported ${rows.length} rows to CSV!`);
+    }
+
+    function saveItemsToActiveList(items) {
+      if (!items.length) return showToast("No keywords to save.");
+      const list = state.savedLists[state.activeListName] || [];
+      const seen = new Set(list.map((i) => i.keyword.toLowerCase()));
+      let added = 0;
+      items.forEach((it) => {
+        if (!seen.has(it.keyword.toLowerCase())) {
+          list.push(it);
+          seen.add(it.keyword.toLowerCase());
+          added++;
+        }
+      });
+      state.savedLists[state.activeListName] = list;
+      persistSavedLists();
+      renderSavedLists();
+      showToast(`Saved ${added} keywords to "${state.activeListName}"!`);
+    }
+
+    function switchWorkspaceView(viewName) {
+      state.activeView = viewName;
+      document.querySelectorAll(".workspace-view").forEach((v) => v.classList.add("hidden"));
+      $(`view-${viewName}`).classList.remove("hidden");
+      document.querySelectorAll(".workspace-tab").forEach((btn) => {
+        btn.className = btn.dataset.view === viewName
+          ? "workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold bg-white text-indigo-600 border border-b-0 border-slate-200 shadow-sm"
+          : "workspace-tab shrink-0 inline-flex items-center gap-2 px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-white/60 transition";
+      });
+    }
+
+    document.querySelectorAll(".workspace-tab").forEach((b) => b.addEventListener("click", () => switchWorkspaceView(b.dataset.view)));
+    $("goToCompareShortcut").addEventListener("click", () => switchWorkspaceView("sitecompare"));
+    document.querySelectorAll(".jump-magic").forEach((b) => b.addEventListener("click", () => {
+      state.activeTab = b.dataset.jump; updateFilterTabUI(); switchWorkspaceView("magic"); renderMagicWorkspace();
+    }));
+
+    document.querySelectorAll(".platform-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.platform = btn.dataset.platform;
+        document.querySelectorAll(".platform-btn").forEach((b) => {
+          b.className = b.dataset.platform === state.platform
+            ? "platform-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition bg-white text-indigo-600 shadow-sm"
+            : "platform-btn flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition text-slate-600 hover:text-slate-900";
+        });
+      });
+    });
+
+    document.querySelectorAll(".sample-chip").forEach((c) => c.addEventListener("click", () => { $("seedInput").value = c.textContent.trim(); $("seedInput").focus(); }));
+    $("searchForm").addEventListener("submit", (e) => { e.preventDefault(); const s = $("seedInput").value.trim(); if (s) { switchWorkspaceView("magic"); runScan(s); } });
+    $("stopBtn").addEventListener("click", () => { state.abortController?.abort(); showToast("Scan stopped."); });
+
+    document.querySelectorAll(".filter-tab").forEach((b) => b.addEventListener("click", () => { state.activeTab = b.dataset.tab; updateFilterTabUI(); renderMagicWorkspace(); }));
+    $("filterInput").addEventListener("input", (e) => { state.filterQuery = e.target.value; renderMagicWorkspace(); });
+    $("intentFilter").addEventListener("change", (e) => { state.intentFilter = e.target.value; renderMagicWorkspace(); });
+    $("kdFilter").addEventListener("change", (e) => { state.kdFilter = e.target.value; renderMagicWorkspace(); });
+    $("wordCountFilter").addEventListener("change", (e) => { state.wordCountFilter = e.target.value; renderMagicWorkspace(); });
+    $("includeFilter").addEventListener("input", (e) => { state.includeTerms = e.target.value; renderMagicWorkspace(); });
+    $("excludeFilter").addEventListener("input", (e) => { state.excludeTerms = e.target.value; renderMagicWorkspace(); });
+    $("resetFiltersBtn").addEventListener("click", () => resetFiltersState(true));
+
+    document.querySelectorAll(".sort-header").forEach((th) => th.addEventListener("click", () => {
+      const k = th.dataset.sort;
+      if (state.sortBy === k) state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+      else { state.sortBy = k; state.sortDir = "desc"; }
+      renderMagicWorkspace();
+    }));
+
+    $("keywordTableBody").addEventListener("click", (e) => {
+      const cb = e.target.closest(".row-checkbox");
+      if (cb) { cb.checked ? state.selectedIds.add(cb.dataset.id) : state.selectedIds.delete(cb.dataset.id); updateSelectionControls(); return; }
+      const copyBtn = e.target.closest(".copy-single-btn");
+      if (copyBtn) copyText(copyBtn.dataset.keyword, `Copied "${copyBtn.dataset.keyword}"`);
+      const briefBtn = e.target.closest(".brief-single-btn");
+      if (briefBtn) { $("briefTargetKw").value = briefBtn.dataset.keyword; renderContentBrief(briefBtn.dataset.keyword); switchWorkspaceView("brief"); }
+    });
+
+    $("selectAllCheckbox").addEventListener("change", (e) => {
+      getFilteredKeywords().forEach((k) => e.target.checked ? state.selectedIds.add(k.id) : state.selectedIds.delete(k.id));
+      renderMagicWorkspace();
+    });
+
+    const getTargetItems = () => {
+      const sel = state.rawKeywords.filter((k) => state.selectedIds.has(k.id));
+      return sel.length ? sel : getFilteredKeywords();
+    };
+
+    $("copySelectedBtn").addEventListener("click", () => {
+      const items = getTargetItems();
+      if (!items.length) return showToast("No keywords to copy.");
+      copyText(items.map((k) => k.keyword).join("\n"), `Copied ${items.length} keywords!`);
+    });
+
+    $("downloadCsvBtn").addEventListener("click", () => {
+      const items = getTargetItems();
+      if (!items.length) return showToast("No keywords to export.");
+      const slug = (state.seed || "saathi").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+      exportCSV(["Rank","Keyword","Intent","Est. Vol","Est. KD%","Est. CPC (INR)","Words","Platform"],
+        items.map((k) => [k.rank, k.keyword, k.intent, k.estVolume, k.kd, k.cpc, k.wordCount, state.platform]),
+        `${slug}-${state.platform}-keywords.csv`);
+    });
+
+    $("downloadJsonBtn").addEventListener("click", () => {
+      const items = getTargetItems();
+      if (!items.length) return showToast("No keywords to export.");
+      downloadTextFile(JSON.stringify(items, null, 2), `keywords-${state.platform}.json`, "application/json");
+      showToast("Exported JSON!");
+    });
+
+    $("saveSelectedBtn").addEventListener("click", () => saveItemsToActiveList(getTargetItems()));
+
+    // Website Compare Listeners
+    $("siteCompareForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      runWebsiteCompare($("mySiteInput").value, $("compSiteInput").value, $("compareSeedInput").value.trim());
+    });
+
+    document.querySelectorAll("[data-cmpfilter]").forEach((btn) => btn.addEventListener("click", () => {
+      state.siteCompareFilter = btn.dataset.cmpfilter;
+      document.querySelectorAll(".cmp-filter-btn").forEach((b) => {
+        b.className = b.dataset.cmpfilter === state.siteCompareFilter
+          ? "cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white"
+          : "cmp-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-700";
+      });
+      renderSiteCompareResults();
+      if (btn.tagName === "BUTTON" && !btn.classList.contains("cmp-filter-btn")) {
+        $("siteCompareResults").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }));
+
+    $("saveMissingKwsBtn").addEventListener("click", () => {
+      const missing = state.siteCompareRows.filter((r) => r.status === "missing");
+      saveItemsToActiveList(missing);
+    });
+
+    $("exportCompareCsvBtn").addEventListener("click", () => {
+      if (!state.siteCompareRows.length) return showToast("Run website comparison first.");
+      exportCSV(
+        ["Keyword", "Est. KD%", `${state.lastCompareDomains.mine} Position`, `${state.lastCompareDomains.comp} Position`, "Status", "Beginner Tip"],
+        state.siteCompareRows.map((r) => [r.keyword, r.kd + "%", r.myPos || "Not Ranked", r.compPos || "Not Ranked", r.status, r.tip]),
+        `website-compare-${state.lastCompareDomains.mine}-vs-${state.lastCompareDomains.comp}.csv`
+      );
+    });
+
+    // Topic Gap, Saved Lists, Content Brief
+    $("gapForm").addEventListener("submit", (e) => { e.preventDefault(); runGapAnalysis($("gapSeedA").value.trim(), $("gapSeedB").value.trim()); });
+    document.querySelectorAll(".gap-tab").forEach((btn) => btn.addEventListener("click", () => {
+      state.activeGapTab = btn.dataset.gaptab;
+      document.querySelectorAll(".gap-tab").forEach((b) => b.className = b.dataset.gaptab === state.activeGapTab ? "gap-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white" : "gap-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700");
+      renderGapTable();
+    }));
+
+    $("createListBtn").addEventListener("click", () => {
+      const name = $("newListNameInput").value.trim();
+      if (!name) return;
+      if (!state.savedLists[name]) state.savedLists[name] = [];
+      state.activeListName = name; $("newListNameInput").value = "";
+      persistSavedLists(); renderSavedLists(); showToast(`List "${name}" created!`);
+    });
+    $("savedListSelect").addEventListener("change", (e) => { state.activeListName = e.target.value; renderSavedLists(); });
+    $("exportSavedCsvBtn").addEventListener("click", () => {
+      const items = state.savedLists[state.activeListName] || [];
+      if (!items.length) return showToast("List is empty.");
+      exportCSV(["Keyword","Intent","Est. KD%","Words"], items.map((k) => [k.keyword, k.intent, k.kd, k.wordCount]), `${state.activeListName}.csv`);
+    });
+    $("clearSavedListBtn").addEventListener("click", () => { state.savedLists[state.activeListName] = []; persistSavedLists(); renderSavedLists(); showToast("List cleared."); });
+
+    $("generateBriefBtn").addEventListener("click", () => renderContentBrief($("briefTargetKw").value));
+    $("copyBriefBtn").addEventListener("click", () => { const md = $("briefOutput").dataset.markdown; if (md) copyText(md, "Copied Markdown Brief!"); });
+
+    // Admin Panel - temporary client-side login gate (production auth must be server-side)
+    const ADMIN_EMAIL = "mk7233624@gmail.com";
+    const ADMIN_PASSWORD_SHA256 = "514f14585227b50d03bea2dc8bd6f59c47bceda23adae27c3b9b81261b9114e3";
+    const isAdminLoggedIn = () => sessionStorage.getItem("keywordSaathiAdminAuth") === "1";
+    const updateAdminGate = () => {
+      $("adminLoginBox").classList.toggle("hidden", isAdminLoggedIn());
+      $("adminProtectedContent").classList.toggle("hidden", !isAdminLoggedIn());
+    };
+    const openAdminPanel = () => {
+      updateAdminGate();
+      $("adminLoginError").classList.add("hidden");
+      $("workerUrlInput").value = state.workerUrl;
+      $("serperKeyInput").value = state.serperKey;
+      $("pageSpeedKeyInput").value = state.pageSpeedKey;
+      $("workerTestStatus").textContent = "";
+      $("settingsModal").classList.remove("hidden");
+    };
+    $("adminLoginForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = $("adminEmailInput").value.trim().toLowerCase();
+      const password = $("adminPasswordInput").value;
+      const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(password));
+      const hash = Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, "0")).join("");
+      if (email === ADMIN_EMAIL && hash === ADMIN_PASSWORD_SHA256) {
+        sessionStorage.setItem("keywordSaathiAdminAuth", "1");
+        $("adminPasswordInput").value = "";
+        $("adminLoginError").classList.add("hidden");
+        updateAdminGate();
+        showToast("Admin login successful");
+      } else {
+        $("adminLoginError").classList.remove("hidden");
+      }
+    });
+    $("adminLogoutBtn").addEventListener("click", () => {
+      sessionStorage.removeItem("keywordSaathiAdminAuth");
+      updateAdminGate();
+      showToast("Admin logged out");
+    });
+
+    const closeAdminPanel = () => $("settingsModal").classList.add("hidden");
+
+    $("openAdminPanelBtn").addEventListener("click", openAdminPanel);
+    $("openSerpKeyBtn").addEventListener("click", openAdminPanel);
+    $("closeAdminPanelBtn").addEventListener("click", closeAdminPanel);
+    $("settingsModal").addEventListener("click", (e) => { if (e.target === $("settingsModal")) closeAdminPanel(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeAdminPanel(); });
+
+    $("copyWorkerCodeBtn").addEventListener("click", () => copyText(WORKER_JS_SOURCE, "Copied worker.js code!"));
+    $("downloadWorkerFileBtn").addEventListener("click", () => {
+      downloadTextFile(WORKER_JS_SOURCE, "worker.js", "application/javascript;charset=utf-8;");
+      showToast("Downloaded worker.js!");
+    });
+
+    $("testWorkerBtn").addEventListener("click", async () => {
+      const u = $("workerUrlInput").value.trim();
+      const st = $("workerTestStatus");
+      if (!u) { st.textContent = "Blank URL = Demo Mode"; return; }
+      st.textContent = "Testing...";
+      try {
+        const res = await fetch(`${u}?q=seo&source=google&gl=in&hl=en`);
+        const j = await res.json();
+        st.textContent = res.ok && Array.isArray(j.suggestions) ? `OK (${j.suggestions.length} suggestions)` : "Invalid response";
+      } catch (e) { st.textContent = `Error: ${e.message}`; }
+    });
+
+    $("saveSettingsBtn").addEventListener("click", () => {
+      state.workerUrl = $("workerUrlInput").value.trim();
+      state.serperKey = $("serperKeyInput").value.trim();
+      state.pageSpeedKey = $("pageSpeedKeyInput").value.trim();
+      localStorage.setItem(STORAGE_KEYS.workerUrl, state.workerUrl);
+      localStorage.setItem(STORAGE_KEYS.serperKey, state.serperKey);
+      localStorage.setItem(STORAGE_KEYS.pageSpeedKey, state.pageSpeedKey);
+      updateModeBadges();
+      closeAdminPanel();
+      showToast("Settings saved!");
+    });
+
+    // SEO Growth Plan: persistent checklist and notes (browser-local)
+    const GROWTH_KEY = "keywordSaathiGrowthPlanV1";
+    const growthFields = ["growthDomain","growthKeyword","growthCompetitor","growthDifficulty","growthIntent","growthSemantic","growthPageUrl","growthBacklinks","growthNotes"];
+    function readGrowthPlan() {
+      try { return JSON.parse(localStorage.getItem(GROWTH_KEY) || "{}"); } catch { return {}; }
+    }
+    function saveGrowthPlan(showMessage = false) {
+      const data = {};
+      growthFields.forEach(id => { const el = $(id); if (el) data[id] = el.value; });
+      document.querySelectorAll("[data-growth-check]").forEach(el => { data["check_"+el.dataset.growthCheck] = el.checked; });
+      localStorage.setItem(GROWTH_KEY, JSON.stringify(data));
+      updateGrowthProgress();
+      if (showMessage) $("growthSaveStatus").textContent = "Saved on this device successfully.";
+    }
+    function updateGrowthProgress() {
+      const checks = [...document.querySelectorAll("[data-growth-check]")];
+      const done = checks.filter(el => el.checked).length;
+      const pct = checks.length ? Math.round(done/checks.length*100) : 0;
+      $("growthDoneCount").textContent = `${done}/${checks.length}`;
+      $("growthProgressText").textContent = `${pct}% complete`;
+      $("growthProgressBar").style.width = `${pct}%`;
+    }
+    function loadGrowthPlan() {
+      const data = readGrowthPlan();
+      growthFields.forEach(id => { const el = $(id); if (el && data[id] !== undefined) el.value = data[id]; });
+      document.querySelectorAll("[data-growth-check]").forEach(el => { el.checked = Boolean(data["check_"+el.dataset.growthCheck]); });
+      updateGrowthProgress();
+    }
+    document.querySelectorAll("#view-growth input, #view-growth select, #view-growth textarea").forEach(el => {
+      el.addEventListener("input", () => saveGrowthPlan());
+      el.addEventListener("change", () => saveGrowthPlan());
+    });
+    $("saveGrowthPlanBtn").addEventListener("click", () => saveGrowthPlan(true));
+    $("exportGrowthPlanBtn").addEventListener("click", () => {
+      saveGrowthPlan();
+      const data = readGrowthPlan();
+      const lines = ["KeywordSaathi - SEO Growth Plan", ...growthFields.map(id => `${id.replace("growth","")}: ${data[id] || ""}`), "", "Checklist:", ...[...document.querySelectorAll("[data-growth-check]")].map(el => `${el.checked ? "[x]" : "[ ]"} ${el.parentElement.textContent.trim()}`)];
+      downloadTextFile(lines.join("\\n"), "keywordsaathi-seo-growth-plan.txt");
+    });
+    $("resetGrowthPlanBtn").addEventListener("click", () => {
+      if (!confirm("Is device par saved SEO Growth Plan reset kar dein?")) return;
+      localStorage.removeItem(GROWTH_KEY);
+      document.querySelectorAll("#view-growth input, #view-growth select, #view-growth textarea").forEach(el => { if (el.type === "checkbox") el.checked = false; else el.value = ""; });
+      updateGrowthProgress(); $("growthSaveStatus").textContent = "Plan reset.";
+    });
+    loadGrowthPlan();
+
+    // Website SEO audit via Google's PageSpeed Insights API (mobile)
+    let latestAuditReport = null;
+    const auditLabels = {
+      'document-title':['Page title','Add one clear, descriptive title that matches the page topic.'],
+      'meta-description':['Meta description','Write a unique, useful summary that encourages the right searcher to click.'],
+      'is-crawlable':['Page crawlability','Check robots directives and make sure the page is allowed to be crawled.'],
+      'canonical':['Canonical URL','Set a correct canonical URL for the preferred version of this page.'],
+      'robots-txt':['Robots.txt','Review robots.txt and ensure important resources/pages are not blocked.'],
+      'image-alt':['Image alternative text','Add meaningful alt text to informative images; use empty alt for decorative images.'],
+      'crawlable-anchors':['Crawlable links','Use normal links with valid href destinations for navigation.'],
+      'link-text':['Descriptive link text','Replace vague link labels with descriptive text that explains the destination.'],
+      'viewport':['Mobile viewport','Add a responsive viewport meta tag and test on small screens.'],
+      'font-size':['Readable font size','Ensure body text is comfortably readable on mobile.'],
+      'tap-targets':['Touch targets','Give buttons and links enough size and spacing for mobile use.'],
+      'largest-contentful-paint':['Largest Contentful Paint','Optimize the main hero/image, server response and render-blocking resources.'],
+      'cumulative-layout-shift':['Cumulative Layout Shift','Reserve image/ad space and avoid inserting content above existing content.'],
+      'speed-index':['Speed Index','Reduce heavy scripts, unused CSS and large assets.']
+    };
+    function auditEscape(value) { return String(value ?? '').replace(/[&<>\"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch])); }
+    function auditStatus(message, type='info') {
+      const el=$('auditStatus'); el.className='rounded-lg p-3 text-sm '+(type==='error'?'bg-red-50 text-red-700 border border-red-100':type==='success'?'bg-emerald-50 text-emerald-700 border border-emerald-100':'bg-blue-50 text-blue-700 border border-blue-100');
+      el.textContent=message; el.classList.remove('hidden');
+    }
+    function scoreCard(label, score) {
+      const value=score==null?'—':Math.round(score*100);
+      const tone=score==null?'text-slate-400':score>=.9?'text-emerald-600':score>=.5?'text-amber-600':'text-red-600';
+      return `<div class="bg-white border border-slate-200 rounded-2xl p-4"><div class="text-xs text-slate-500">${label}</div><div class="text-3xl font-extrabold mt-1 ${tone}">${value}${score==null?'':'/100'}</div></div>`;
+    }
+    async function runWebsiteAudit() {
+      let url=$('auditUrl').value.trim();
+      if(!url){auditStatus('Pehle website URL enter karein.','error');return;}
+      try { const u=new URL(url); if(!['http:','https:'].includes(u.protocol)) throw new Error(); url=u.href; }
+      catch { auditStatus('Valid http:// ya https:// URL enter karein.','error');return; }
+      // Require the user's own saved key; do not call Google's shared unauthenticated consumer endpoint.
+      const savedPageSpeedKey = (state.pageSpeedKey || localStorage.getItem(STORAGE_KEYS.pageSpeedKey) || '').trim();
+      if (!savedPageSpeedKey) {
+        auditStatus('Google PageSpeed API Key abhi set nahi hai. Admin Panel → Google PageSpeed Insights API Key mein apni key paste karke Save Settings dabayein. Abhi koi API request nahi bheji gayi.', 'error');
+        return;
+      }
+      const btn=$('runAuditBtn'); btn.disabled=true; btn.textContent='Analyzing…'; $('auditResults').classList.add('hidden');
+      auditStatus('Aapki saved Google PageSpeed API Key se mobile audit chal raha hai. Ismein kuch seconds lag sakte hain.');
+      try {
+        const params=new URLSearchParams({url, strategy:'mobile', key:savedPageSpeedKey});
+        ['PERFORMANCE','SEO','ACCESSIBILITY','BEST_PRACTICES'].forEach(category=>params.append('category',category));
+        const endpoint='https://www.googleapis.com/pagespeedonline/v5/runPagespeed?'+params.toString();
+        const response=await fetch(endpoint); if(!response.ok) { let msg='API request failed ('+response.status+').'; try{const e=await response.json();msg=e.error?.message||msg;}catch{} throw new Error(msg); }
+        const data=await response.json(); const cats=data.lighthouseResult?.categories||{}; const audits=data.lighthouseResult?.audits||{};
+        const report={url, fetchedAt:new Date().toISOString(), scores:{performance:cats.performance?.score,seo:cats.seo?.score,accessibility:cats.accessibility?.score,bestPractices:cats['best-practices']?.score}, issues:[], details:[]};
+        Object.entries(auditLabels).forEach(([id,meta])=>{const a=audits[id]; if(a && a.score!==null && a.score<.9) report.issues.push({id,title:meta[0],advice:meta[1],display:a.displayValue||'',score:a.score});});
+        const detailIds=['is-crawlable','robots-txt','canonical','document-title','meta-description','viewport','image-alt','crawlable-anchors','largest-contentful-paint','cumulative-layout-shift'];
+        detailIds.forEach(id=>{const a=audits[id];if(a)report.details.push({title:a.title||id,display:a.displayValue||a.description||'',score:a.score});});
+        latestAuditReport=report; localStorage.setItem('keywordSaathiLastWebsiteAudit',JSON.stringify(report));
+        $('auditScoreCards').innerHTML=scoreCard('Performance',report.scores.performance)+scoreCard('SEO',report.scores.seo)+scoreCard('Accessibility',report.scores.accessibility)+scoreCard('Best Practices',report.scores.bestPractices);
+        $('auditIssueCount').textContent=report.issues.length+' items';
+        $('auditIssues').innerHTML=report.issues.length?report.issues.sort((a,b)=>(a.score??1)-(b.score??1)).map(x=>`<div class="border border-amber-100 bg-amber-50/60 rounded-xl p-3"><div class="flex justify-between gap-2"><strong class="text-sm text-slate-800">${auditEscape(x.title)}</strong><span class="text-xs font-bold text-amber-700">${Math.round(x.score*100)}/100</span></div><p class="text-xs text-slate-600 mt-1">${auditEscape(x.advice)}</p>${x.display?`<p class="text-xs text-slate-500 mt-1">Result: ${auditEscape(x.display)}</p>`:''}</div>`).join(''):'<p class="text-sm text-emerald-700 bg-emerald-50 rounded-lg p-3">In selected audit checks mein koi major issue flag nahi hua. Phir bhi manual review zaroor karein.</p>';
+        $('auditDetails').innerHTML=report.details.map(x=>`<div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-2"><span class="text-slate-700">${auditEscape(x.title)}</span><span class="text-right text-slate-500 text-xs">${auditEscape(x.display||'No additional details')}</span></div>`).join('');
+        $('auditPsiLink').href='https://pagespeed.web.dev/analysis?url='+encodeURIComponent(url);
+        $('auditResults').classList.remove('hidden'); auditStatus('Audit complete. Neeche score aur prioritized fixes dekhein.','success');
+      } catch(err) { const message=String(err.message||''); const quota=/quota|daily limit|rate limit/i.test(message); auditStatus((quota?'Aapki Google Cloud API key ke project ka quota/limit hit hua hai. Google Cloud Console → APIs & Services → PageSpeed Insights API → Quotas check karein. ':'Audit complete nahi ho saka: ')+message+' — API key, API enablement aur key restrictions check karein. Koi audit report generate nahi hui.','error'); }
+      finally {btn.disabled=false;btn.textContent='Analyze Website';}
+    }
+    $('runAuditBtn').addEventListener('click',runWebsiteAudit);
+    $('auditUrl').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();runWebsiteAudit();}});
+    $('exportAuditBtn').addEventListener('click',()=>{
+      if(!latestAuditReport)return; const r=latestAuditReport;
+      const lines=['KeywordSaathi Website SEO Audit',`URL: ${r.url}`,`Date: ${r.fetchedAt}`,'', 'Scores:',...Object.entries(r.scores).map(([k,v])=>`${k}: ${v==null?'N/A':Math.round(v*100)+'/100'}`),'','Issues:',...(r.issues.length?r.issues.map(i=>`- ${i.title}: ${i.advice} ${i.display}`):['No major issues flagged in selected checks.']),'','Details:',...r.details.map(d=>`- ${d.title}: ${d.display}`),'','Note: PageSpeed Insights audit is a snapshot, not a ranking or indexing guarantee.'];
+      downloadTextFile(lines.join('\n'),'keywordsaathi-website-seo-audit.txt');
+    });
+    try { const prev=JSON.parse(localStorage.getItem('keywordSaathiLastWebsiteAudit')||'null'); if(prev?.url) $('auditUrl').value=prev.url; } catch {}
+
+    // Init
+    updateModeBadges();
+    renderSavedLists();
+    renderContentBrief("sip calculator");
+  </script>
+</body>
+</html>
+
